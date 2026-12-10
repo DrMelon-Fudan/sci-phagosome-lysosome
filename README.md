@@ -102,6 +102,12 @@ These are derived from public data or are large intermediate objects; they are r
 
 ---
 
+## Supplementary table (Table S1)
+
+The leave-one-animal-out sensitivity analysis of the animal-level module scores is provided as **`results/tables/leave_one_out_animal_module_scores.csv`**. This table is cited in the manuscript as **Table S1 / Additional file 1** and reports, for the rat cohort, the module-score difference and Welch P value after omitting each animal in turn (columns: `module`, `omitted_animal`, `omitted_group`, `difference`, `welch_p`).
+
+---
+
 ## Data availability
 
 All source datasets are publicly available:
