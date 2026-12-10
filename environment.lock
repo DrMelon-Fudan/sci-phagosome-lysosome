@@ -1,0 +1,26 @@
+# 分析环境锁定（R 包版本，2026-12-07 生成）
+# 用于审稿核查与最小复现包（重生图1排序、图2富集、图S7共有基因）
+
+R: 4.5.3 (2026-03-11)
+
+packages:
+  affy: 1.88.0
+  limma: 3.66.0
+  fgsea: 1.36.2
+  DESeq2: 1.50.2
+  edgeR: 4.8.2
+  Matrix: 1.7-4
+  clusterProfiler: 4.18.4
+  ggplot2: 4.0.5
+  dplyr: 1.2.1
+  reshape2: 1.4.5
+  patchwork: 1.3.2
+  cowplot: 1.2.0
+  ggrepel: 0.9.8
+  Seurat: 6.0.1
+  org.Rn.eg.db: 3.22.0
+  org.Mm.eg.db: 3.22.0
+
+# 未安装（由自有实现替代）：WGCNA、pheatmap、scran
+# 说明：WGCNA 分析由 step9e_wgcna.R 以自有实现完成；
+#       空间 spot 归一化直接采用作者提供的 log 归一化表达，未用 scran。

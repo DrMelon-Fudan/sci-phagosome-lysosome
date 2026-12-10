@@ -1,0 +1,5 @@
+"map","module","n_rat_le","n_mouse_le","n_rat_le_bg","n_mouse_le_bg","n_rat_le_mapped","n_shared","jaccard","bg_size"
+"strict","phagosome",73,56,57,48,57,42,0.666666666666667,143
+"strict","lysosome",92,85,82,73,82,63,0.684782608695652,171
+"extended","phagosome",73,56,60,50,60,44,0.666666666666667,148
+"extended","lysosome",92,85,83,74,83,64,0.688172043010753,172

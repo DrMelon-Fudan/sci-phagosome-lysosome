@@ -1,0 +1,1355 @@
+source_gene_id	kegg_gene_id	gene_symbol	species	source_db	db_version	download_date	pathway_id	module	pathway_name
+rno:100359675	100359675	Alpp	rat	KEGG	2026/12/04	2026-12-05	rno04145	phagosome	Phagocytosis
+rno:100361457	100361457	Actg1l1	rat	KEGG	2026/12/04	2026-12-05	rno04145	phagosome	Phagocytosis
+rno:100361891	100361891	Rab5al1	rat	KEGG	2026/12/04	2026-12-05	rno04145	phagosome	Phagocytosis
+rno:100363064	100363064	Cd209fl1	rat	KEGG	2026/12/04	2026-12-05	rno04145	phagosome	Phagocytosis
+rno:102546590	102546590	H2-m10.6l	rat	KEGG	2026/12/04	2026-12-05	rno04145	phagosome	Phagocytosis
+rno:102557303	102557303	Vamp9	rat	KEGG	2026/12/04	2026-12-05	rno04145	phagosome	Phagocytosis
+rno:108348617	108348617	Sec61gl2	rat	KEGG	2026/12/04	2026-12-05	rno04145	phagosome	Phagocytosis
+rno:108351999	108351999	Sec61gl4	rat	KEGG	2026/12/04	2026-12-05	rno04145	phagosome	Phagocytosis
+rno:108352097	108352097	Sec61gl5	rat	KEGG	2026/12/04	2026-12-05	rno04145	phagosome	Phagocytosis
+rno:108353050	108353050	Sec61gl3	rat	KEGG	2026/12/04	2026-12-05	rno04145	phagosome	Phagocytosis
+rno:114091	114091	Fcnb	rat	KEGG	2026/12/04	2026-12-05	rno04145	phagosome	Phagocytosis
+rno:114553	114553	Ncf1	rat	KEGG	2026/12/04	2026-12-05	rno04145	phagosome	Phagocytosis
+rno:114558	114558	Becn1	rat	KEGG	2026/12/04	2026-12-05	rno04145	phagosome	Phagocytosis
+rno:116455	116455	Atp6v0a2	rat	KEGG	2026/12/04	2026-12-05	rno04145	phagosome	Phagocytosis
+rno:116591	116591	Fcgr2a	rat	KEGG	2026/12/04	2026-12-05	rno04145	phagosome	Phagocytosis
+rno:116659	116659	Dync1i2	rat	KEGG	2026/12/04	2026-12-05	rno04145	phagosome	Phagocytosis
+rno:116664	116664	Atp6v1f	rat	KEGG	2026/12/04	2026-12-05	rno04145	phagosome	Phagocytosis
+rno:117596	117596	Atp6v1b2	rat	KEGG	2026/12/04	2026-12-05	rno04145	phagosome	Phagocytosis
+rno:120093085	120093085	Cd36l2	rat	KEGG	2026/12/04	2026-12-05	rno04145	phagosome	Phagocytosis
+rno:120093125	120093125	RT1-O1l1	rat	KEGG	2026/12/04	2026-12-05	rno04145	phagosome	Phagocytosis
+rno:120098222	120098222	Potef-ps1	rat	KEGG	2026/12/04	2026-12-05	rno04145	phagosome	Phagocytosis
+rno:120098596	120098596	Gabarapl4	rat	KEGG	2026/12/04	2026-12-05	rno04145	phagosome	Phagocytosis
+rno:120100624	120100624	LOC120100624	rat	KEGG	2026/12/04	2026-12-05	rno04145	phagosome	Phagocytosis
+rno:134478824	134478824	LOC134478824	rat	KEGG	2026/12/04	2026-12-05	rno04145	phagosome	Phagocytosis
+rno:134481532	134481532	LOC134481532	rat	KEGG	2026/12/04	2026-12-05	rno04145	phagosome	Phagocytosis
+rno:134484121	134484121	LOC134484121	rat	KEGG	2026/12/04	2026-12-05	rno04145	phagosome	Phagocytosis
+rno:134484162	134484162	LOC134484162	rat	KEGG	2026/12/04	2026-12-05	rno04145	phagosome	Phagocytosis
+rno:134486712	134486712	LOC134486712	rat	KEGG	2026/12/04	2026-12-05	rno04145	phagosome	Phagocytosis
+rno:140694	140694	Dnm1	rat	KEGG	2026/12/04	2026-12-05	rno04145	phagosome	Phagocytosis
+rno:140734	140734	Dynll2	rat	KEGG	2026/12/04	2026-12-05	rno04145	phagosome	Phagocytosis
+rno:140914	140914	Olr1	rat	KEGG	2026/12/04	2026-12-05	rno04145	phagosome	Phagocytosis
+rno:155151	155151	Coro1a	rat	KEGG	2026/12/04	2026-12-05	rno04145	phagosome	Phagocytosis
+rno:170496	170496	Lcn2	rat	KEGG	2026/12/04	2026-12-05	rno04145	phagosome	Phagocytosis
+rno:170667	170667	Atp6v0c	rat	KEGG	2026/12/04	2026-12-05	rno04145	phagosome	Phagocytosis
+rno:170714	170714	Dynlrb1	rat	KEGG	2026/12/04	2026-12-05	rno04145	phagosome	Phagocytosis
+rno:170911	170911	Pik3ca	rat	KEGG	2026/12/04	2026-12-05	rno04145	phagosome	Phagocytosis
+rno:170921	170921	Itga2	rat	KEGG	2026/12/04	2026-12-05	rno04145	phagosome	Phagocytosis
+rno:171293	171293	Ctsd	rat	KEGG	2026/12/04	2026-12-05	rno04145	phagosome	Phagocytosis
+rno:171415	171415	Atg3	rat	KEGG	2026/12/04	2026-12-05	rno04145	phagosome	Phagocytosis
+rno:171574	171574	Dnm3	rat	KEGG	2026/12/04	2026-12-05	rno04145	phagosome	Phagocytosis
+rno:24186	24186	Alb	rat	KEGG	2026/12/04	2026-12-05	rno04145	phagosome	Phagocytosis
+rno:24197	24197	Alpi	rat	KEGG	2026/12/04	2026-12-05	rno04145	phagosome	Phagocytosis
+rno:24232	24232	C3	rat	KEGG	2026/12/04	2026-12-05	rno04145	phagosome	Phagocytosis
+rno:24255	24255	Cftr	rat	KEGG	2026/12/04	2026-12-05	rno04145	phagosome	Phagocytosis
+rno:24511	24511	Itgb1	rat	KEGG	2026/12/04	2026-12-05	rno04145	phagosome	Phagocytosis
+rno:24548	24548	Mbl1	rat	KEGG	2026/12/04	2026-12-05	rno04145	phagosome	Phagocytosis
+rno:24598	24598	Nos1	rat	KEGG	2026/12/04	2026-12-05	rno04145	phagosome	Phagocytosis
+rno:246118	246118	Tubb3	rat	KEGG	2026/12/04	2026-12-05	rno04145	phagosome	Phagocytosis
+rno:24747	24747	RT1-M3-1	rat	KEGG	2026/12/04	2026-12-05	rno04145	phagosome	Phagocytosis
+rno:24750	24750	RT1-N3	rat	KEGG	2026/12/04	2026-12-05	rno04145	phagosome	Phagocytosis
+rno:24751	24751	RT1-O1	rat	KEGG	2026/12/04	2026-12-05	rno04145	phagosome	Phagocytosis
+rno:24773	24773	Sftpa1	rat	KEGG	2026/12/04	2026-12-05	rno04145	phagosome	Phagocytosis
+rno:24803	24803	Vamp2	rat	KEGG	2026/12/04	2026-12-05	rno04145	phagosome	Phagocytosis
+rno:24811	24811	Tap1	rat	KEGG	2026/12/04	2026-12-05	rno04145	phagosome	Phagocytosis
+rno:24812	24812	Tap2	rat	KEGG	2026/12/04	2026-12-05	rno04145	phagosome	Phagocytosis
+rno:24944	24944	Lamp2	rat	KEGG	2026/12/04	2026-12-05	rno04145	phagosome	Phagocytosis
+rno:24973	24973	RT1-A1	rat	KEGG	2026/12/04	2026-12-05	rno04145	phagosome	Phagocytosis
+rno:24974	24974	RT1-A2	rat	KEGG	2026/12/04	2026-12-05	rno04145	phagosome	Phagocytosis
+rno:24981	24981	RT1-Db2	rat	KEGG	2026/12/04	2026-12-05	rno04145	phagosome	Phagocytosis
+rno:24984	24984	RT1-DOa	rat	KEGG	2026/12/04	2026-12-05	rno04145	phagosome	Phagocytosis
+rno:24986	24986	RT1-Ha	rat	KEGG	2026/12/04	2026-12-05	rno04145	phagosome	Phagocytosis
+rno:24988	24988	RT1-M2	rat	KEGG	2026/12/04	2026-12-05	rno04145	phagosome	Phagocytosis
+rno:25021	25021	Itgam	rat	KEGG	2026/12/04	2026-12-05	rno04145	phagosome	Phagocytosis
+rno:25073	25073	Scarb1	rat	KEGG	2026/12/04	2026-12-05	rno04145	phagosome	Phagocytosis
+rno:25155	25155	Syk	rat	KEGG	2026/12/04	2026-12-05	rno04145	phagosome	Phagocytosis
+rno:25211	25211	Lyz2	rat	KEGG	2026/12/04	2026-12-05	rno04145	phagosome	Phagocytosis
+rno:252902	252902	Dync1li1	rat	KEGG	2026/12/04	2026-12-05	rno04145	phagosome	Phagocytosis
+rno:25304	25304	Comp	rat	KEGG	2026/12/04	2026-12-05	rno04145	phagosome	Phagocytosis
+rno:25328	25328	Lamp1	rat	KEGG	2026/12/04	2026-12-05	rno04145	phagosome	Phagocytosis
+rno:25350	25350	Sftpd	rat	KEGG	2026/12/04	2026-12-05	rno04145	phagosome	Phagocytosis
+rno:25513	25513	Pik3r1	rat	KEGG	2026/12/04	2026-12-05	rno04145	phagosome	Phagocytosis
+rno:25586	25586	Alpl	rat	KEGG	2026/12/04	2026-12-05	rno04145	phagosome	Phagocytosis
+rno:25697	25697	Ctsl	rat	KEGG	2026/12/04	2026-12-05	rno04145	phagosome	Phagocytosis
+rno:25751	25751	Dnm2	rat	KEGG	2026/12/04	2026-12-05	rno04145	phagosome	Phagocytosis
+rno:257645	257645	Itgb5	rat	KEGG	2026/12/04	2026-12-05	rno04145	phagosome	Phagocytosis
+rno:259221	259221	Osbpl1a	rat	KEGG	2026/12/04	2026-12-05	rno04145	phagosome	Phagocytosis
+rno:286958	286958	Np4	rat	KEGG	2026/12/04	2026-12-05	rno04145	phagosome	Phagocytosis
+rno:286995	286995	Defa5	rat	KEGG	2026/12/04	2026-12-05	rno04145	phagosome	Phagocytosis
+rno:287531	287531	Rilp	rat	KEGG	2026/12/04	2026-12-05	rno04145	phagosome	Phagocytosis
+rno:287709	287709	Rab5c	rat	KEGG	2026/12/04	2026-12-05	rno04145	phagosome	Phagocytosis
+rno:287876	287876	Actg1	rat	KEGG	2026/12/04	2026-12-05	rno04145	phagosome	Phagocytosis
+rno:288375	288375	Cd209a	rat	KEGG	2026/12/04	2026-12-05	rno04145	phagosome	Phagocytosis
+rno:288378	288378	Clec4m	rat	KEGG	2026/12/04	2026-12-05	rno04145	phagosome	Phagocytosis
+rno:288386	288386	Cd209cl2	rat	KEGG	2026/12/04	2026-12-05	rno04145	phagosome	Phagocytosis
+rno:288779	288779	Rab5b	rat	KEGG	2026/12/04	2026-12-05	rno04145	phagosome	Phagocytosis
+rno:289211	289211	Fcgr2b	rat	KEGG	2026/12/04	2026-12-05	rno04145	phagosome	Phagocytosis
+rno:289407	289407	Atp6v1g3	rat	KEGG	2026/12/04	2026-12-05	rno04145	phagosome	Phagocytosis
+rno:290257	290257	Ctsg	rat	KEGG	2026/12/04	2026-12-05	rno04145	phagosome	Phagocytosis
+rno:290798	290798	Dctn6	rat	KEGG	2026/12/04	2026-12-05	rno04145	phagosome	Phagocytosis
+rno:290856	290856	Defa24	rat	KEGG	2026/12/04	2026-12-05	rno04145	phagosome	Phagocytosis
+rno:291081	291081	Tubb2b	rat	KEGG	2026/12/04	2026-12-05	rno04145	phagosome	Phagocytosis
+rno:291287	291287	Tubal3	rat	KEGG	2026/12/04	2026-12-05	rno04145	phagosome	Phagocytosis
+rno:291327	291327	Mrc1	rat	KEGG	2026/12/04	2026-12-05	rno04145	phagosome	Phagocytosis
+rno:29144	29144	Canx	rat	KEGG	2026/12/04	2026-12-05	rno04145	phagosome	Phagocytosis
+rno:29167	29167	Dctn1	rat	KEGG	2026/12/04	2026-12-05	rno04145	phagosome	Phagocytosis
+rno:29175	29175	Ctsk	rat	KEGG	2026/12/04	2026-12-05	rno04145	phagosome	Phagocytosis
+rno:29184	29184	Cd36	rat	KEGG	2026/12/04	2026-12-05	rno04145	phagosome	Phagocytosis
+rno:29186	29186	Cd63	rat	KEGG	2026/12/04	2026-12-05	rno04145	phagosome	Phagocytosis
+rno:291969	291969	Atp6v0d1	rat	KEGG	2026/12/04	2026-12-05	rno04145	phagosome	Phagocytosis
+rno:29213	29213	Tubb4a	rat	KEGG	2026/12/04	2026-12-05	rno04145	phagosome	Phagocytosis
+rno:29214	29214	Tubb5	rat	KEGG	2026/12/04	2026-12-05	rno04145	phagosome	Phagocytosis
+rno:29220	29220	Thbs4	rat	KEGG	2026/12/04	2026-12-05	rno04145	phagosome	Phagocytosis
+rno:292406	292406	Thbs2	rat	KEGG	2026/12/04	2026-12-05	rno04145	phagosome	Phagocytosis
+rno:29260	29260	Tlr4	rat	KEGG	2026/12/04	2026-12-05	rno04145	phagosome	Phagocytosis
+rno:29302	29302	Itgb3	rat	KEGG	2026/12/04	2026-12-05	rno04145	phagosome	Phagocytosis
+rno:293650	293650	Tcirg1	rat	KEGG	2026/12/04	2026-12-05	rno04145	phagosome	Phagocytosis
+rno:294010	294010	Actr1a	rat	KEGG	2026/12/04	2026-12-05	rno04145	phagosome	Phagocytosis
+rno:294213	294213	RT1-M1-4	rat	KEGG	2026/12/04	2026-12-05	rno04145	phagosome	Phagocytosis
+rno:294228	294228	RT1-S3	rat	KEGG	2026/12/04	2026-12-05	rno04145	phagosome	Phagocytosis
+rno:294269	294269	RT1-Da	rat	KEGG	2026/12/04	2026-12-05	rno04145	phagosome	Phagocytosis
+rno:294270	294270	RT1-Db1	rat	KEGG	2026/12/04	2026-12-05	rno04145	phagosome	Phagocytosis
+rno:294273	294273	RT1-DMb	rat	KEGG	2026/12/04	2026-12-05	rno04145	phagosome	Phagocytosis
+rno:294274	294274	RT1-DMa	rat	KEGG	2026/12/04	2026-12-05	rno04145	phagosome	Phagocytosis
+rno:29448	29448	Rab7a	rat	KEGG	2026/12/04	2026-12-05	rno04145	phagosome	Phagocytosis
+rno:29489	29489	Dync1h1	rat	KEGG	2026/12/04	2026-12-05	rno04145	phagosome	Phagocytosis
+rno:295279	295279	Fcgr1a	rat	KEGG	2026/12/04	2026-12-05	rno04145	phagosome	Phagocytosis
+rno:29528	29528	Vamp3	rat	KEGG	2026/12/04	2026-12-05	rno04145	phagosome	Phagocytosis
+rno:295631	295631	Pla2r1	rat	KEGG	2026/12/04	2026-12-05	rno04145	phagosome	Phagocytosis
+rno:29564	29564	Dync1i1	rat	KEGG	2026/12/04	2026-12-05	rno04145	phagosome	Phagocytosis
+rno:296083	296083	Vps18	rat	KEGG	2026/12/04	2026-12-05	rno04145	phagosome	Phagocytosis
+rno:296159	296159	Vps16	rat	KEGG	2026/12/04	2026-12-05	rno04145	phagosome	Phagocytosis
+rno:296321	296321	Bpi	rat	KEGG	2026/12/04	2026-12-05	rno04145	phagosome	Phagocytosis
+rno:296456	296456	Itgav	rat	KEGG	2026/12/04	2026-12-05	rno04145	phagosome	Phagocytosis
+rno:296461	296461	Osbpl2	rat	KEGG	2026/12/04	2026-12-05	rno04145	phagosome	Phagocytosis
+rno:296554	296554	Tubb4b	rat	KEGG	2026/12/04	2026-12-05	rno04145	phagosome	Phagocytosis
+rno:296981	296981	Atp6v0a4	rat	KEGG	2026/12/04	2026-12-05	rno04145	phagosome	Phagocytosis
+rno:29741	29741	Pik3r2	rat	KEGG	2026/12/04	2026-12-05	rno04145	phagosome	Phagocytosis
+rno:297566	297566	Atp6v1e1	rat	KEGG	2026/12/04	2026-12-05	rno04145	phagosome	Phagocytosis
+rno:29757	29757	Atp6v0a1	rat	KEGG	2026/12/04	2026-12-05	rno04145	phagosome	Phagocytosis
+rno:297797	297797	Atp6v1h	rat	KEGG	2026/12/04	2026-12-05	rno04145	phagosome	Phagocytosis
+rno:297932	297932	Atp6v0d2	rat	KEGG	2026/12/04	2026-12-05	rno04145	phagosome	Phagocytosis
+rno:298068	298068	Sec61b	rat	KEGG	2026/12/04	2026-12-05	rno04145	phagosome	Phagocytosis
+rno:298103	298103	Atp6v1g1	rat	KEGG	2026/12/04	2026-12-05	rno04145	phagosome	Phagocytosis
+rno:298451	298451	Atp6v0b	rat	KEGG	2026/12/04	2026-12-05	rno04145	phagosome	Phagocytosis
+rno:298767	298767	Dync2li1	rat	KEGG	2026/12/04	2026-12-05	rno04145	phagosome	Phagocytosis
+rno:299121	299121	Actr10	rat	KEGG	2026/12/04	2026-12-05	rno04145	phagosome	Phagocytosis
+rno:299159	299159	Atp6v1d	rat	KEGG	2026/12/04	2026-12-05	rno04145	phagosome	Phagocytosis
+rno:299606	299606	Elane	rat	KEGG	2026/12/04	2026-12-05	rno04145	phagosome	Phagocytosis
+rno:299850	299850	Dctn2	rat	KEGG	2026/12/04	2026-12-05	rno04145	phagosome	Phagocytosis
+rno:299971	299971	Atp6v1c1	rat	KEGG	2026/12/04	2026-12-05	rno04145	phagosome	Phagocytosis
+rno:300218	300218	Tuba1c	rat	KEGG	2026/12/04	2026-12-05	rno04145	phagosome	Phagocytosis
+rno:301034	301034	Ltf	rat	KEGG	2026/12/04	2026-12-05	rno04145	phagosome	Phagocytosis
+rno:303413	303413	Mpo	rat	KEGG	2026/12/04	2026-12-05	rno04145	phagosome	Phagocytosis
+rno:303885	303885	Rubcn	rat	KEGG	2026/12/04	2026-12-05	rno04145	phagosome	Phagocytosis
+rno:304197	304197	Cd209l1	rat	KEGG	2026/12/04	2026-12-05	rno04145	phagosome	Phagocytosis
+rno:304485	304485	Hvcn1	rat	KEGG	2026/12/04	2026-12-05	rno04145	phagosome	Phagocytosis
+rno:304966	304966	Fcgr3a	rat	KEGG	2026/12/04	2026-12-05	rno04145	phagosome	Phagocytosis
+rno:305353	305353	Tlr6	rat	KEGG	2026/12/04	2026-12-05	rno04145	phagosome	Phagocytosis
+rno:305354	305354	Tlr1	rat	KEGG	2026/12/04	2026-12-05	rno04145	phagosome	Phagocytosis
+rno:306991	306991	Vps41	rat	KEGG	2026/12/04	2026-12-05	rno04145	phagosome	Phagocytosis
+rno:307351	307351	Tubb6	rat	KEGG	2026/12/04	2026-12-05	rno04145	phagosome	Phagocytosis
+rno:307868	307868	Mon1b	rat	KEGG	2026/12/04	2026-12-05	rno04145	phagosome	Phagocytosis
+rno:308846	308846	Uvrag	rat	KEGG	2026/12/04	2026-12-05	rno04145	phagosome	Phagocytosis
+rno:308865	308865	Atg16l2	rat	KEGG	2026/12/04	2026-12-05	rno04145	phagosome	Phagocytosis
+rno:308961	308961	Dctn5	rat	KEGG	2026/12/04	2026-12-05	rno04145	phagosome	Phagocytosis
+rno:309584	309584	RT1-M4	rat	KEGG	2026/12/04	2026-12-05	rno04145	phagosome	Phagocytosis
+rno:309600	309600	RT1-CE12	rat	KEGG	2026/12/04	2026-12-05	rno04145	phagosome	Phagocytosis
+rno:309603	309603	RT1-CE1	rat	KEGG	2026/12/04	2026-12-05	rno04145	phagosome	Phagocytosis
+rno:309607	309607	RT1-CE5	rat	KEGG	2026/12/04	2026-12-05	rno04145	phagosome	Phagocytosis
+rno:309621	309621	RT1-Ba	rat	KEGG	2026/12/04	2026-12-05	rno04145	phagosome	Phagocytosis
+rno:309622	309622	RT1-Bb	rat	KEGG	2026/12/04	2026-12-05	rno04145	phagosome	Phagocytosis
+rno:309627	309627	RT1-A3	rat	KEGG	2026/12/04	2026-12-05	rno04145	phagosome	Phagocytosis
+rno:309684	309684	Itgb2	rat	KEGG	2026/12/04	2026-12-05	rno04145	phagosome	Phagocytosis
+rno:310553	310553	Tlr2	rat	KEGG	2026/12/04	2026-12-05	rno04145	phagosome	Phagocytosis
+rno:310710	310710	Sec22b	rat	KEGG	2026/12/04	2026-12-05	rno04145	phagosome	Phagocytosis
+rno:311880	311880	Gapvd1	rat	KEGG	2026/12/04	2026-12-05	rno04145	phagosome	Phagocytosis
+rno:312488	312488	Atp6v1b1	rat	KEGG	2026/12/04	2026-12-05	rno04145	phagosome	Phagocytosis
+rno:312647	312647	Atg7	rat	KEGG	2026/12/04	2026-12-05	rno04145	phagosome	Phagocytosis
+rno:312689	312689	M6pr	rat	KEGG	2026/12/04	2026-12-05	rno04145	phagosome	Phagocytosis
+rno:313391	313391	Atg4c	rat	KEGG	2026/12/04	2026-12-05	rno04145	phagosome	Phagocytosis
+rno:314615	314615	Prtn3	rat	KEGG	2026/12/04	2026-12-05	rno04145	phagosome	Phagocytosis
+rno:314764	314764	Eea1	rat	KEGG	2026/12/04	2026-12-05	rno04145	phagosome	Phagocytosis
+rno:315346	315346	Itga5	rat	KEGG	2026/12/04	2026-12-05	rno04145	phagosome	Phagocytosis
+rno:315600	315600	Vps11	rat	KEGG	2026/12/04	2026-12-05	rno04145	phagosome	Phagocytosis
+rno:315999	315999	Mon1a	rat	KEGG	2026/12/04	2026-12-05	rno04145	phagosome	Phagocytosis
+rno:316333	316333	Actr1b	rat	KEGG	2026/12/04	2026-12-05	rno04145	phagosome	Phagocytosis
+rno:316457	316457	Pikfyve	rat	KEGG	2026/12/04	2026-12-05	rno04145	phagosome	Phagocytosis
+rno:316531	316531	Tuba4a	rat	KEGG	2026/12/04	2026-12-05	rno04145	phagosome	Phagocytosis
+rno:316640	316640	Atg4b	rat	KEGG	2026/12/04	2026-12-05	rno04145	phagosome	Phagocytosis
+rno:360323	360323	RT1-N2	rat	KEGG	2026/12/04	2026-12-05	rno04145	phagosome	Phagocytosis
+rno:360768	360768	Ccz1	rat	KEGG	2026/12/04	2026-12-05	rno04145	phagosome	Phagocytosis
+rno:360797	360797	Rabgef1	rat	KEGG	2026/12/04	2026-12-05	rno04145	phagosome	Phagocytosis
+rno:360953	360953	Stx18	rat	KEGG	2026/12/04	2026-12-05	rno04145	phagosome	Phagocytosis
+rno:361273	361273	Sec61a2	rat	KEGG	2026/12/04	2026-12-05	rno04145	phagosome	Phagocytosis
+rno:361289	361289	Colec12	rat	KEGG	2026/12/04	2026-12-05	rno04145	phagosome	Phagocytosis
+rno:361321	361321	Atg12	rat	KEGG	2026/12/04	2026-12-05	rno04145	phagosome	Phagocytosis
+rno:361415	361415	Dynlrb2	rat	KEGG	2026/12/04	2026-12-05	rno04145	phagosome	Phagocytosis
+rno:361787	361787	RT1-T24-1	rat	KEGG	2026/12/04	2026-12-05	rno04145	phagosome	Phagocytosis
+rno:362199	362199	Vps39	rat	KEGG	2026/12/04	2026-12-05	rno04145	phagosome	Phagocytosis
+rno:362245	362245	Map1lc3a	rat	KEGG	2026/12/04	2026-12-05	rno04145	phagosome	Phagocytosis
+rno:362504	362504	Dctn3	rat	KEGG	2026/12/04	2026-12-05	rno04145	phagosome	Phagocytosis
+rno:362802	362802	Atp6v1c2	rat	KEGG	2026/12/04	2026-12-05	rno04145	phagosome	Phagocytosis
+rno:362881	362881	RGD1306474	rat	KEGG	2026/12/04	2026-12-05	rno04145	phagosome	Phagocytosis
+rno:363131	363131	Pik3r4	rat	KEGG	2026/12/04	2026-12-05	rno04145	phagosome	Phagocytosis
+rno:363278	363278	Atg16l1	rat	KEGG	2026/12/04	2026-12-05	rno04145	phagosome	Phagocytosis
+rno:363448	363448	Dynlt3	rat	KEGG	2026/12/04	2026-12-05	rno04145	phagosome	Phagocytosis
+rno:363856	363856	Cd209d	rat	KEGG	2026/12/04	2026-12-05	rno04145	phagosome	Phagocytosis
+rno:363875	363875	Rac1	rat	KEGG	2026/12/04	2026-12-05	rno04145	phagosome	Phagocytosis
+rno:364018	364018	Ncf2	rat	KEGG	2026/12/04	2026-12-05	rno04145	phagosome	Phagocytosis
+rno:365183	365183	Fcar	rat	KEGG	2026/12/04	2026-12-05	rno04145	phagosome	Phagocytosis
+rno:365527	365527	RT1-M6-2	rat	KEGG	2026/12/04	2026-12-05	rno04145	phagosome	Phagocytosis
+rno:365542	365542	RT1-DOb	rat	KEGG	2026/12/04	2026-12-05	rno04145	phagosome	Phagocytosis
+rno:365601	365601	Atg5	rat	KEGG	2026/12/04	2026-12-05	rno04145	phagosome	Phagocytosis
+rno:366508	366508	Pik3cd	rat	KEGG	2026/12/04	2026-12-05	rno04145	phagosome	Phagocytosis
+rno:366545	366545	Atp6v1e2	rat	KEGG	2026/12/04	2026-12-05	rno04145	phagosome	Phagocytosis
+rno:366588	366588	Colec11	rat	KEGG	2026/12/04	2026-12-05	rno04145	phagosome	Phagocytosis
+rno:366957	366957	Rac2	rat	KEGG	2026/12/04	2026-12-05	rno04145	phagosome	Phagocytosis
+rno:367308	367308	Alpg	rat	KEGG	2026/12/04	2026-12-05	rno04145	phagosome	Phagocytosis
+rno:367391	367391	Marco	rat	KEGG	2026/12/04	2026-12-05	rno04145	phagosome	Phagocytosis
+rno:368044	368044	Atp6v1g2	rat	KEGG	2026/12/04	2026-12-05	rno04145	phagosome	Phagocytosis
+rno:368153	368153	RT1-CE7	rat	KEGG	2026/12/04	2026-12-05	rno04145	phagosome	Phagocytosis
+rno:406194	406194	RT1-T18	rat	KEGG	2026/12/04	2026-12-05	rno04145	phagosome	Phagocytosis
+rno:414779	414779	RT1-CE2	rat	KEGG	2026/12/04	2026-12-05	rno04145	phagosome	Phagocytosis
+rno:414783	414783	RT1-CE4	rat	KEGG	2026/12/04	2026-12-05	rno04145	phagosome	Phagocytosis
+rno:414784	414784	RT1-T24-4	rat	KEGG	2026/12/04	2026-12-05	rno04145	phagosome	Phagocytosis
+rno:414785	414785	RT1-M6-1	rat	KEGG	2026/12/04	2026-12-05	rno04145	phagosome	Phagocytosis
+rno:414786	414786	RT1-M1-2	rat	KEGG	2026/12/04	2026-12-05	rno04145	phagosome	Phagocytosis
+rno:414788	414788	RT1-T24-3	rat	KEGG	2026/12/04	2026-12-05	rno04145	phagosome	Phagocytosis
+rno:414789	414789	RT1-CE15	rat	KEGG	2026/12/04	2026-12-05	rno04145	phagosome	Phagocytosis
+rno:414790	414790	RT1-CE13	rat	KEGG	2026/12/04	2026-12-05	rno04145	phagosome	Phagocytosis
+rno:414791	414791	RT1-CE11	rat	KEGG	2026/12/04	2026-12-05	rno04145	phagosome	Phagocytosis
+rno:414792	414792	RT1-CE10	rat	KEGG	2026/12/04	2026-12-05	rno04145	phagosome	Phagocytosis
+rno:414793	414793	RT1-CE3	rat	KEGG	2026/12/04	2026-12-05	rno04145	phagosome	Phagocytosis
+rno:414819	414819	RT1-CE16	rat	KEGG	2026/12/04	2026-12-05	rno04145	phagosome	Phagocytosis
+rno:436582	436582	Atp6v0e2	rat	KEGG	2026/12/04	2026-12-05	rno04145	phagosome	Phagocytosis
+rno:445442	445442	Thbs1	rat	KEGG	2026/12/04	2026-12-05	rno04145	phagosome	Phagocytosis
+rno:497891	497891	Timd4	rat	KEGG	2026/12/04	2026-12-05	rno04145	phagosome	Phagocytosis
+rno:498011	498011	Mrc2	rat	KEGG	2026/12/04	2026-12-05	rno04145	phagosome	Phagocytosis
+rno:498276	498276	Fcgr2al1	rat	KEGG	2026/12/04	2026-12-05	rno04145	phagosome	Phagocytosis
+rno:498638	498638	Msr1	rat	KEGG	2026/12/04	2026-12-05	rno04145	phagosome	Phagocytosis
+rno:498658	498658	Defa9	rat	KEGG	2026/12/04	2026-12-05	rno04145	phagosome	Phagocytosis
+rno:498659	498659	Ratnp-3b	rat	KEGG	2026/12/04	2026-12-05	rno04145	phagosome	Phagocytosis
+rno:498736	498736	Tubb2a	rat	KEGG	2026/12/04	2026-12-05	rno04145	phagosome	Phagocytosis
+rno:498977	498977	Dctn3l1	rat	KEGG	2026/12/04	2026-12-05	rno04145	phagosome	Phagocytosis
+rno:499400	499400	RT1-M5	rat	KEGG	2026/12/04	2026-12-05	rno04145	phagosome	Phagocytosis
+rno:499402	499402	H2-Q7-ps1	rat	KEGG	2026/12/04	2026-12-05	rno04145	phagosome	Phagocytosis
+rno:499985	499985	Cd36l1	rat	KEGG	2026/12/04	2026-12-05	rno04145	phagosome	Phagocytosis
+rno:500319	500319	Tuba3a	rat	KEGG	2026/12/04	2026-12-05	rno04145	phagosome	Phagocytosis
+rno:500363	500363	Tuba3b	rat	KEGG	2026/12/04	2026-12-05	rno04145	phagosome	Phagocytosis
+rno:500377	500377	Tuba8	rat	KEGG	2026/12/04	2026-12-05	rno04145	phagosome	Phagocytosis
+rno:500904	500904	Ncf4	rat	KEGG	2026/12/04	2026-12-05	rno04145	phagosome	Phagocytosis
+rno:500929	500929	Tuba1b	rat	KEGG	2026/12/04	2026-12-05	rno04145	phagosome	Phagocytosis
+rno:501686	501686	Atp6v1g1l1	rat	KEGG	2026/12/04	2026-12-05	rno04145	phagosome	Phagocytosis
+rno:501797	501797	Cd209e	rat	KEGG	2026/12/04	2026-12-05	rno04145	phagosome	Phagocytosis
+rno:501854	501854	Rab7b	rat	KEGG	2026/12/04	2026-12-05	rno04145	phagosome	Phagocytosis
+rno:502902	502902	Clec7a	rat	KEGG	2026/12/04	2026-12-05	rno04145	phagosome	Phagocytosis
+rno:50645	50645	Rab27a	rat	KEGG	2026/12/04	2026-12-05	rno04145	phagosome	Phagocytosis
+rno:50654	50654	Ctss	rat	KEGG	2026/12/04	2026-12-05	rno04145	phagosome	Phagocytosis
+rno:54243	54243	Cr1l	rat	KEGG	2026/12/04	2026-12-05	rno04145	phagosome	Phagocytosis
+rno:56084	56084	Hgs	rat	KEGG	2026/12/04	2026-12-05	rno04145	phagosome	Phagocytosis
+rno:58945	58945	Dynll1	rat	KEGG	2026/12/04	2026-12-05	rno04145	phagosome	Phagocytosis
+rno:58974	58974	Gabarap	rat	KEGG	2026/12/04	2026-12-05	rno04145	phagosome	Phagocytosis
+rno:60350	60350	Cd14	rat	KEGG	2026/12/04	2026-12-05	rno04145	phagosome	Phagocytosis
+rno:60466	60466	Stx7	rat	KEGG	2026/12/04	2026-12-05	rno04145	phagosome	Phagocytosis
+rno:60664	60664	Pik3r3	rat	KEGG	2026/12/04	2026-12-05	rno04145	phagosome	Phagocytosis
+rno:613220	613220	Defal1	rat	KEGG	2026/12/04	2026-12-05	rno04145	phagosome	Phagocytosis
+rno:613223	613223	Defa6	rat	KEGG	2026/12/04	2026-12-05	rno04145	phagosome	Phagocytosis
+rno:613224	613224	Defa8	rat	KEGG	2026/12/04	2026-12-05	rno04145	phagosome	Phagocytosis
+rno:613225	613225	Defa3	rat	KEGG	2026/12/04	2026-12-05	rno04145	phagosome	Phagocytosis
+rno:63849	63849	Mmp8	rat	KEGG	2026/12/04	2026-12-05	rno04145	phagosome	Phagocytosis
+rno:64158	64158	Tuba1a	rat	KEGG	2026/12/04	2026-12-05	rno04145	phagosome	Phagocytosis
+rno:64202	64202	Calr	rat	KEGG	2026/12/04	2026-12-05	rno04145	phagosome	Phagocytosis
+rno:64529	64529	Ctsb	rat	KEGG	2026/12/04	2026-12-05	rno04145	phagosome	Phagocytosis
+rno:64621	64621	Akp3	rat	KEGG	2026/12/04	2026-12-05	rno04145	phagosome	Phagocytosis
+rno:64630	64630	Snap23	rat	KEGG	2026/12/04	2026-12-05	rno04145	phagosome	Phagocytosis
+rno:64633	64633	Rab5a	rat	KEGG	2026/12/04	2026-12-05	rno04145	phagosome	Phagocytosis
+rno:64668	64668	Mbl2	rat	KEGG	2026/12/04	2026-12-05	rno04145	phagosome	Phagocytosis
+rno:64670	64670	Gabarapl2	rat	KEGG	2026/12/04	2026-12-05	rno04145	phagosome	Phagocytosis
+rno:64862	64862	Map1lc3b	rat	KEGG	2026/12/04	2026-12-05	rno04145	phagosome	Phagocytosis
+rno:65033	65033	Stx12	rat	KEGG	2026/12/04	2026-12-05	rno04145	phagosome	Phagocytosis
+rno:65052	65052	Pik3c3	rat	KEGG	2026/12/04	2026-12-05	rno04145	phagosome	Phagocytosis
+rno:65081	65081	Vps33a	rat	KEGG	2026/12/04	2026-12-05	rno04145	phagosome	Phagocytosis
+rno:65209	65209	Dync2h1	rat	KEGG	2026/12/04	2026-12-05	rno04145	phagosome	Phagocytosis
+rno:66021	66021	Cybb	rat	KEGG	2026/12/04	2026-12-05	rno04145	phagosome	Phagocytosis
+rno:678769	678769	Atg4a	rat	KEGG	2026/12/04	2026-12-05	rno04145	phagosome	Phagocytosis
+rno:679312	679312	Tubb1	rat	KEGG	2026/12/04	2026-12-05	rno04145	phagosome	Phagocytosis
+rno:680842	680842	RT1-M1-5	rat	KEGG	2026/12/04	2026-12-05	rno04145	phagosome	Phagocytosis
+rno:681309	681309	Thbs3	rat	KEGG	2026/12/04	2026-12-05	rno04145	phagosome	Phagocytosis
+rno:685232	685232	Atp6v1a	rat	KEGG	2026/12/04	2026-12-05	rno04145	phagosome	Phagocytosis
+rno:686505	686505	Atg4d	rat	KEGG	2026/12/04	2026-12-05	rno04145	phagosome	Phagocytosis
+rno:688047	688047	Lyc2	rat	KEGG	2026/12/04	2026-12-05	rno04145	phagosome	Phagocytosis
+rno:688750	688750	Cd209f	rat	KEGG	2026/12/04	2026-12-05	rno04145	phagosome	Phagocytosis
+rno:688858	688858	Cd209al3	rat	KEGG	2026/12/04	2026-12-05	rno04145	phagosome	Phagocytosis
+rno:688951	688951	Cd209c	rat	KEGG	2026/12/04	2026-12-05	rno04145	phagosome	Phagocytosis
+rno:689134	689134	Sec61g	rat	KEGG	2026/12/04	2026-12-05	rno04145	phagosome	Phagocytosis
+rno:689161	689161	Gabarapl1	rat	KEGG	2026/12/04	2026-12-05	rno04145	phagosome	Phagocytosis
+rno:689537	689537	Calr4	rat	KEGG	2026/12/04	2026-12-05	rno04145	phagosome	Phagocytosis
+rno:79129	79129	Cyba	rat	KEGG	2026/12/04	2026-12-05	rno04145	phagosome	Phagocytosis
+rno:80843	80843	Sec61a1	rat	KEGG	2026/12/04	2026-12-05	rno04145	phagosome	Phagocytosis
+rno:81641	81641	Anpep	rat	KEGG	2026/12/04	2026-12-05	rno04145	phagosome	Phagocytosis
+rno:81655	81655	Dync1li2	rat	KEGG	2026/12/04	2026-12-05	rno04145	phagosome	Phagocytosis
+rno:81687	81687	Mmp9	rat	KEGG	2026/12/04	2026-12-05	rno04145	phagosome	Phagocytosis
+rno:81803	81803	Stx4	rat	KEGG	2026/12/04	2026-12-05	rno04145	phagosome	Phagocytosis
+rno:81822	81822	Actb	rat	KEGG	2026/12/04	2026-12-05	rno04145	phagosome	Phagocytosis
+rno:83462	83462	Dynlt1	rat	KEGG	2026/12/04	2026-12-05	rno04145	phagosome	Phagocytosis
+rno:83517	83517	Fcna	rat	KEGG	2026/12/04	2026-12-05	rno04145	phagosome	Phagocytosis
+rno:83615	83615	Atp6ap1	rat	KEGG	2026/12/04	2026-12-05	rno04145	phagosome	Phagocytosis
+rno:84428	84428	Dctn4	rat	KEGG	2026/12/04	2026-12-05	rno04145	phagosome	Phagocytosis
+rno:84590	84590	Rab27b	rat	KEGG	2026/12/04	2026-12-05	rno04145	phagosome	Phagocytosis
+rno:85243	85243	Pik3cb	rat	KEGG	2026/12/04	2026-12-05	rno04145	phagosome	Phagocytosis
+rno:85491	85491	Vamp7	rat	KEGG	2026/12/04	2026-12-05	rno04145	phagosome	Phagocytosis
+rno:94170	94170	Atp6v0e1	rat	KEGG	2026/12/04	2026-12-05	rno04145	phagosome	Phagocytosis
+mmu:100038927	100038927	Defa30	mouse	KEGG	2026/12/04	2026-12-05	mmu04145	phagosome	Phagocytosis
+mmu:100040531	100040531	Dynlt1f	mouse	KEGG	2026/12/04	2026-12-05	mmu04145	phagosome	Phagocytosis
+mmu:100040563	100040563	Dynlt1c	mouse	KEGG	2026/12/04	2026-12-05	mmu04145	phagosome	Phagocytosis
+mmu:100041121	100041121	Gm10144	mouse	KEGG	2026/12/04	2026-12-05	mmu04145	phagosome	Phagocytosis
+mmu:100041688	100041688	Defa35	mouse	KEGG	2026/12/04	2026-12-05	mmu04145	phagosome	Phagocytosis
+mmu:100041759	100041759	Defa41	mouse	KEGG	2026/12/04	2026-12-05	mmu04145	phagosome	Phagocytosis
+mmu:100041787	100041787	Defa40	mouse	KEGG	2026/12/04	2026-12-05	mmu04145	phagosome	Phagocytosis
+mmu:100041811	100041811	Defa27	mouse	KEGG	2026/12/04	2026-12-05	mmu04145	phagosome	Phagocytosis
+mmu:100041890	100041890	Defa32	mouse	KEGG	2026/12/04	2026-12-05	mmu04145	phagosome	Phagocytosis
+mmu:100041895	100041895	Defa37	mouse	KEGG	2026/12/04	2026-12-05	mmu04145	phagosome	Phagocytosis
+mmu:100041952	100041952	Defa34	mouse	KEGG	2026/12/04	2026-12-05	mmu04145	phagosome	Phagocytosis
+mmu:100046078	100046078	Gm15266	mouse	KEGG	2026/12/04	2026-12-05	mmu04145	phagosome	Phagocytosis
+mmu:100226	100226	Stx12	mouse	KEGG	2026/12/04	2026-12-05	mmu04145	phagosome	Phagocytosis
+mmu:100294660	100294660	Defa2	mouse	KEGG	2026/12/04	2026-12-05	mmu04145	phagosome	Phagocytosis
+mmu:100310872	100310872	Dynlt1a	mouse	KEGG	2026/12/04	2026-12-05	mmu04145	phagosome	Phagocytosis
+mmu:100502698	100502698	Rubcn	mouse	KEGG	2026/12/04	2026-12-05	mmu04145	phagosome	Phagocytosis
+mmu:100503970	100503970	AY761185	mouse	KEGG	2026/12/04	2026-12-05	mmu04145	phagosome	Phagocytosis
+mmu:100504404	100504404	H2-Ea	mouse	KEGG	2026/12/04	2026-12-05	mmu04145	phagosome	Phagocytosis
+mmu:100505096	100505096	Defa33	mouse	KEGG	2026/12/04	2026-12-05	mmu04145	phagosome	Phagocytosis
+mmu:100529082	100529082	H2-T27	mouse	KEGG	2026/12/04	2026-12-05	mmu04145	phagosome	Phagocytosis
+mmu:100862126	100862126	Defa36	mouse	KEGG	2026/12/04	2026-12-05	mmu04145	phagosome	Phagocytosis
+mmu:101055909	101055909	Sec61bl	mouse	KEGG	2026/12/04	2026-12-05	mmu04145	phagosome	Phagocytosis
+mmu:102632470	102632470	Gm30534	mouse	KEGG	2026/12/04	2026-12-05	mmu04145	phagosome	Phagocytosis
+mmu:102636661	102636661	Gm33666	mouse	KEGG	2026/12/04	2026-12-05	mmu04145	phagosome	Phagocytosis
+mmu:102639650	102639650	Vamp9	mouse	KEGG	2026/12/04	2026-12-05	mmu04145	phagosome	Phagocytosis
+mmu:103967	103967	Dnm3	mouse	KEGG	2026/12/04	2026-12-05	mmu04145	phagosome	Phagocytosis
+mmu:108078	108078	Olr1	mouse	KEGG	2026/12/04	2026-12-05	mmu04145	phagosome	Phagocytosis
+mmu:108664	108664	Atp6v1h	mouse	KEGG	2026/12/04	2026-12-05	mmu04145	phagosome	Phagocytosis
+mmu:108802	108802	Calr4	mouse	KEGG	2026/12/04	2026-12-05	mmu04145	phagosome	Phagocytosis
+mmu:110350	110350	Dync2h1	mouse	KEGG	2026/12/04	2026-12-05	mmu04145	phagosome	Phagocytosis
+mmu:110557	110557	H2-Q6	mouse	KEGG	2026/12/04	2026-12-05	mmu04145	phagosome	Phagocytosis
+mmu:110558	110558	H2-Q9	mouse	KEGG	2026/12/04	2026-12-05	mmu04145	phagosome	Phagocytosis
+mmu:110696	110696	H2-M10.3	mouse	KEGG	2026/12/04	2026-12-05	mmu04145	phagosome	Phagocytosis
+mmu:110935	110935	Atp6v1b1	mouse	KEGG	2026/12/04	2026-12-05	mmu04145	phagosome	Phagocytosis
+mmu:114143	114143	Atp6v0b	mouse	KEGG	2026/12/04	2026-12-05	mmu04145	phagosome	Phagocytosis
+mmu:11461	11461	Actb	mouse	KEGG	2026/12/04	2026-12-05	mmu04145	phagosome	Phagocytosis
+mmu:11465	11465	Actg1	mouse	KEGG	2026/12/04	2026-12-05	mmu04145	phagosome	Phagocytosis
+mmu:115488348	115488348	Gm16261	mouse	KEGG	2026/12/04	2026-12-05	mmu04145	phagosome	Phagocytosis
+mmu:11647	11647	Alpl	mouse	KEGG	2026/12/04	2026-12-05	mmu04145	phagosome	Phagocytosis
+mmu:11648	11648	Akp3	mouse	KEGG	2026/12/04	2026-12-05	mmu04145	phagosome	Phagocytosis
+mmu:11650	11650	Alppl2	mouse	KEGG	2026/12/04	2026-12-05	mmu04145	phagosome	Phagocytosis
+mmu:11657	11657	Alb	mouse	KEGG	2026/12/04	2026-12-05	mmu04145	phagosome	Phagocytosis
+mmu:11793	11793	Atg5	mouse	KEGG	2026/12/04	2026-12-05	mmu04145	phagosome	Phagocytosis
+mmu:11891	11891	Rab27a	mouse	KEGG	2026/12/04	2026-12-05	mmu04145	phagosome	Phagocytosis
+mmu:11964	11964	Atp6v1a	mouse	KEGG	2026/12/04	2026-12-05	mmu04145	phagosome	Phagocytosis
+mmu:11966	11966	Atp6v1b2	mouse	KEGG	2026/12/04	2026-12-05	mmu04145	phagosome	Phagocytosis
+mmu:11972	11972	Atp6v0d1	mouse	KEGG	2026/12/04	2026-12-05	mmu04145	phagosome	Phagocytosis
+mmu:11973	11973	Atp6v1e1	mouse	KEGG	2026/12/04	2026-12-05	mmu04145	phagosome	Phagocytosis
+mmu:11974	11974	Atp6v0e	mouse	KEGG	2026/12/04	2026-12-05	mmu04145	phagosome	Phagocytosis
+mmu:11975	11975	Atp6v0a1	mouse	KEGG	2026/12/04	2026-12-05	mmu04145	phagosome	Phagocytosis
+mmu:11984	11984	Atp6v0c	mouse	KEGG	2026/12/04	2026-12-05	mmu04145	phagosome	Phagocytosis
+mmu:12266	12266	C3	mouse	KEGG	2026/12/04	2026-12-05	mmu04145	phagosome	Phagocytosis
+mmu:12317	12317	Calr	mouse	KEGG	2026/12/04	2026-12-05	mmu04145	phagosome	Phagocytosis
+mmu:12330	12330	Canx	mouse	KEGG	2026/12/04	2026-12-05	mmu04145	phagosome	Phagocytosis
+mmu:12475	12475	Cd14	mouse	KEGG	2026/12/04	2026-12-05	mmu04145	phagosome	Phagocytosis
+mmu:12491	12491	Cd36	mouse	KEGG	2026/12/04	2026-12-05	mmu04145	phagosome	Phagocytosis
+mmu:12512	12512	Cd63	mouse	KEGG	2026/12/04	2026-12-05	mmu04145	phagosome	Phagocytosis
+mmu:12638	12638	Cftr	mouse	KEGG	2026/12/04	2026-12-05	mmu04145	phagosome	Phagocytosis
+mmu:12721	12721	Coro1a	mouse	KEGG	2026/12/04	2026-12-05	mmu04145	phagosome	Phagocytosis
+mmu:12845	12845	Comp	mouse	KEGG	2026/12/04	2026-12-05	mmu04145	phagosome	Phagocytosis
+mmu:12946	12946	Cr1l	mouse	KEGG	2026/12/04	2026-12-05	mmu04145	phagosome	Phagocytosis
+mmu:13030	13030	Ctsb	mouse	KEGG	2026/12/04	2026-12-05	mmu04145	phagosome	Phagocytosis
+mmu:13033	13033	Ctsd	mouse	KEGG	2026/12/04	2026-12-05	mmu04145	phagosome	Phagocytosis
+mmu:13035	13035	Ctsg	mouse	KEGG	2026/12/04	2026-12-05	mmu04145	phagosome	Phagocytosis
+mmu:13038	13038	Ctsk	mouse	KEGG	2026/12/04	2026-12-05	mmu04145	phagosome	Phagocytosis
+mmu:13039	13039	Ctsl	mouse	KEGG	2026/12/04	2026-12-05	mmu04145	phagosome	Phagocytosis
+mmu:13040	13040	Ctss	mouse	KEGG	2026/12/04	2026-12-05	mmu04145	phagosome	Phagocytosis
+mmu:13057	13057	Cyba	mouse	KEGG	2026/12/04	2026-12-05	mmu04145	phagosome	Phagocytosis
+mmu:13058	13058	Cybb	mouse	KEGG	2026/12/04	2026-12-05	mmu04145	phagosome	Phagocytosis
+mmu:13191	13191	Dctn1	mouse	KEGG	2026/12/04	2026-12-05	mmu04145	phagosome	Phagocytosis
+mmu:13218	13218	Defa29	mouse	KEGG	2026/12/04	2026-12-05	mmu04145	phagosome	Phagocytosis
+mmu:13226	13226	Defa31	mouse	KEGG	2026/12/04	2026-12-05	mmu04145	phagosome	Phagocytosis
+mmu:13236	13236	Defa25	mouse	KEGG	2026/12/04	2026-12-05	mmu04145	phagosome	Phagocytosis
+mmu:13237	13237	Defa3	mouse	KEGG	2026/12/04	2026-12-05	mmu04145	phagosome	Phagocytosis
+mmu:13239	13239	Defa5	mouse	KEGG	2026/12/04	2026-12-05	mmu04145	phagosome	Phagocytosis
+mmu:13424	13424	Dync1h1	mouse	KEGG	2026/12/04	2026-12-05	mmu04145	phagosome	Phagocytosis
+mmu:13426	13426	Dync1i1	mouse	KEGG	2026/12/04	2026-12-05	mmu04145	phagosome	Phagocytosis
+mmu:13427	13427	Dync1i2	mouse	KEGG	2026/12/04	2026-12-05	mmu04145	phagosome	Phagocytosis
+mmu:13429	13429	Dnm1	mouse	KEGG	2026/12/04	2026-12-05	mmu04145	phagosome	Phagocytosis
+mmu:13430	13430	Dnm2	mouse	KEGG	2026/12/04	2026-12-05	mmu04145	phagosome	Phagocytosis
+mmu:140494	140494	Atp6v0a4	mouse	KEGG	2026/12/04	2026-12-05	mmu04145	phagosome	Phagocytosis
+mmu:140792	140792	Colec12	mouse	KEGG	2026/12/04	2026-12-05	mmu04145	phagosome	Phagocytosis
+mmu:14129	14129	Fcgr1	mouse	KEGG	2026/12/04	2026-12-05	mmu04145	phagosome	Phagocytosis
+mmu:14130	14130	Fcgr2b	mouse	KEGG	2026/12/04	2026-12-05	mmu04145	phagosome	Phagocytosis
+mmu:14131	14131	Fcgr3	mouse	KEGG	2026/12/04	2026-12-05	mmu04145	phagosome	Phagocytosis
+mmu:14133	14133	Fcna	mouse	KEGG	2026/12/04	2026-12-05	mmu04145	phagosome	Phagocytosis
+mmu:14134	14134	Fcnb	mouse	KEGG	2026/12/04	2026-12-05	mmu04145	phagosome	Phagocytosis
+mmu:14960	14960	H2-Aa	mouse	KEGG	2026/12/04	2026-12-05	mmu04145	phagosome	Phagocytosis
+mmu:14961	14961	H2-Ab1	mouse	KEGG	2026/12/04	2026-12-05	mmu04145	phagosome	Phagocytosis
+mmu:14963	14963	H2-Bl	mouse	KEGG	2026/12/04	2026-12-05	mmu04145	phagosome	Phagocytosis
+mmu:14964	14964	H2-D1	mouse	KEGG	2026/12/04	2026-12-05	mmu04145	phagosome	Phagocytosis
+mmu:14969	14969	H2-Eb1	mouse	KEGG	2026/12/04	2026-12-05	mmu04145	phagosome	Phagocytosis
+mmu:14972	14972	H2-K1	mouse	KEGG	2026/12/04	2026-12-05	mmu04145	phagosome	Phagocytosis
+mmu:14985	14985	H2-M10.1	mouse	KEGG	2026/12/04	2026-12-05	mmu04145	phagosome	Phagocytosis
+mmu:14990	14990	H2-M2	mouse	KEGG	2026/12/04	2026-12-05	mmu04145	phagosome	Phagocytosis
+mmu:14991	14991	H2-M3	mouse	KEGG	2026/12/04	2026-12-05	mmu04145	phagosome	Phagocytosis
+mmu:14997	14997	H2-M9	mouse	KEGG	2026/12/04	2026-12-05	mmu04145	phagosome	Phagocytosis
+mmu:14998	14998	H2-DMa	mouse	KEGG	2026/12/04	2026-12-05	mmu04145	phagosome	Phagocytosis
+mmu:14999	14999	H2-DMb1	mouse	KEGG	2026/12/04	2026-12-05	mmu04145	phagosome	Phagocytosis
+mmu:15000	15000	H2-DMb2	mouse	KEGG	2026/12/04	2026-12-05	mmu04145	phagosome	Phagocytosis
+mmu:15001	15001	H2-Oa	mouse	KEGG	2026/12/04	2026-12-05	mmu04145	phagosome	Phagocytosis
+mmu:15002	15002	H2-Ob	mouse	KEGG	2026/12/04	2026-12-05	mmu04145	phagosome	Phagocytosis
+mmu:15006	15006	H2-Q1	mouse	KEGG	2026/12/04	2026-12-05	mmu04145	phagosome	Phagocytosis
+mmu:15007	15007	H2-Q10	mouse	KEGG	2026/12/04	2026-12-05	mmu04145	phagosome	Phagocytosis
+mmu:15013	15013	H2-Q2	mouse	KEGG	2026/12/04	2026-12-05	mmu04145	phagosome	Phagocytosis
+mmu:15015	15015	H2-Q4	mouse	KEGG	2026/12/04	2026-12-05	mmu04145	phagosome	Phagocytosis
+mmu:15018	15018	H2-Q7	mouse	KEGG	2026/12/04	2026-12-05	mmu04145	phagosome	Phagocytosis
+mmu:15024	15024	H2-T10	mouse	KEGG	2026/12/04	2026-12-05	mmu04145	phagosome	Phagocytosis
+mmu:15039	15039	H2-T22	mouse	KEGG	2026/12/04	2026-12-05	mmu04145	phagosome	Phagocytosis
+mmu:15040	15040	H2-T23	mouse	KEGG	2026/12/04	2026-12-05	mmu04145	phagosome	Phagocytosis
+mmu:15042	15042	H2-T24	mouse	KEGG	2026/12/04	2026-12-05	mmu04145	phagosome	Phagocytosis
+mmu:15043	15043	H2-T3	mouse	KEGG	2026/12/04	2026-12-05	mmu04145	phagosome	Phagocytosis
+mmu:15239	15239	Hgs	mouse	KEGG	2026/12/04	2026-12-05	mmu04145	phagosome	Phagocytosis
+mmu:16398	16398	Itga2	mouse	KEGG	2026/12/04	2026-12-05	mmu04145	phagosome	Phagocytosis
+mmu:16402	16402	Itga5	mouse	KEGG	2026/12/04	2026-12-05	mmu04145	phagosome	Phagocytosis
+mmu:16409	16409	Itgam	mouse	KEGG	2026/12/04	2026-12-05	mmu04145	phagosome	Phagocytosis
+mmu:16410	16410	Itgav	mouse	KEGG	2026/12/04	2026-12-05	mmu04145	phagosome	Phagocytosis
+mmu:16412	16412	Itgb1	mouse	KEGG	2026/12/04	2026-12-05	mmu04145	phagosome	Phagocytosis
+mmu:16414	16414	Itgb2	mouse	KEGG	2026/12/04	2026-12-05	mmu04145	phagosome	Phagocytosis
+mmu:16415	16415	Itgb2l	mouse	KEGG	2026/12/04	2026-12-05	mmu04145	phagosome	Phagocytosis
+mmu:16416	16416	Itgb3	mouse	KEGG	2026/12/04	2026-12-05	mmu04145	phagosome	Phagocytosis
+mmu:16419	16419	Itgb5	mouse	KEGG	2026/12/04	2026-12-05	mmu04145	phagosome	Phagocytosis
+mmu:16783	16783	Lamp1	mouse	KEGG	2026/12/04	2026-12-05	mmu04145	phagosome	Phagocytosis
+mmu:16784	16784	Lamp2	mouse	KEGG	2026/12/04	2026-12-05	mmu04145	phagosome	Phagocytosis
+mmu:16790	16790	Anpep	mouse	KEGG	2026/12/04	2026-12-05	mmu04145	phagosome	Phagocytosis
+mmu:16819	16819	Lcn2	mouse	KEGG	2026/12/04	2026-12-05	mmu04145	phagosome	Phagocytosis
+mmu:17002	17002	Ltf	mouse	KEGG	2026/12/04	2026-12-05	mmu04145	phagosome	Phagocytosis
+mmu:170776	170776	Cd209c	mouse	KEGG	2026/12/04	2026-12-05	mmu04145	phagosome	Phagocytosis
+mmu:170779	170779	Cd209d	mouse	KEGG	2026/12/04	2026-12-05	mmu04145	phagosome	Phagocytosis
+mmu:170780	170780	Cd209e	mouse	KEGG	2026/12/04	2026-12-05	mmu04145	phagosome	Phagocytosis
+mmu:170786	170786	Cd209a	mouse	KEGG	2026/12/04	2026-12-05	mmu04145	phagosome	Phagocytosis
+mmu:17105	17105	Lyz2	mouse	KEGG	2026/12/04	2026-12-05	mmu04145	phagosome	Phagocytosis
+mmu:17110	17110	Lyz1	mouse	KEGG	2026/12/04	2026-12-05	mmu04145	phagosome	Phagocytosis
+mmu:17113	17113	M6pr	mouse	KEGG	2026/12/04	2026-12-05	mmu04145	phagosome	Phagocytosis
+mmu:17167	17167	Marco	mouse	KEGG	2026/12/04	2026-12-05	mmu04145	phagosome	Phagocytosis
+mmu:17194	17194	Mbl1	mouse	KEGG	2026/12/04	2026-12-05	mmu04145	phagosome	Phagocytosis
+mmu:17195	17195	Mbl2	mouse	KEGG	2026/12/04	2026-12-05	mmu04145	phagosome	Phagocytosis
+mmu:17394	17394	Mmp8	mouse	KEGG	2026/12/04	2026-12-05	mmu04145	phagosome	Phagocytosis
+mmu:17395	17395	Mmp9	mouse	KEGG	2026/12/04	2026-12-05	mmu04145	phagosome	Phagocytosis
+mmu:17523	17523	Mpo	mouse	KEGG	2026/12/04	2026-12-05	mmu04145	phagosome	Phagocytosis
+mmu:17533	17533	Mrc1	mouse	KEGG	2026/12/04	2026-12-05	mmu04145	phagosome	Phagocytosis
+mmu:17534	17534	Mrc2	mouse	KEGG	2026/12/04	2026-12-05	mmu04145	phagosome	Phagocytosis
+mmu:17969	17969	Ncf1	mouse	KEGG	2026/12/04	2026-12-05	mmu04145	phagosome	Phagocytosis
+mmu:17970	17970	Ncf2	mouse	KEGG	2026/12/04	2026-12-05	mmu04145	phagosome	Phagocytosis
+mmu:17972	17972	Ncf4	mouse	KEGG	2026/12/04	2026-12-05	mmu04145	phagosome	Phagocytosis
+mmu:18125	18125	Nos1	mouse	KEGG	2026/12/04	2026-12-05	mmu04145	phagosome	Phagocytosis
+mmu:18706	18706	Pik3ca	mouse	KEGG	2026/12/04	2026-12-05	mmu04145	phagosome	Phagocytosis
+mmu:18707	18707	Pik3cd	mouse	KEGG	2026/12/04	2026-12-05	mmu04145	phagosome	Phagocytosis
+mmu:18708	18708	Pik3r1	mouse	KEGG	2026/12/04	2026-12-05	mmu04145	phagosome	Phagocytosis
+mmu:18709	18709	Pik3r2	mouse	KEGG	2026/12/04	2026-12-05	mmu04145	phagosome	Phagocytosis
+mmu:18710	18710	Pik3r3	mouse	KEGG	2026/12/04	2026-12-05	mmu04145	phagosome	Phagocytosis
+mmu:18711	18711	Pikfyve	mouse	KEGG	2026/12/04	2026-12-05	mmu04145	phagosome	Phagocytosis
+mmu:18779	18779	Pla2r1	mouse	KEGG	2026/12/04	2026-12-05	mmu04145	phagosome	Phagocytosis
+mmu:19152	19152	Prtn3	mouse	KEGG	2026/12/04	2026-12-05	mmu04145	phagosome	Phagocytosis
+mmu:19344	19344	Rab5b	mouse	KEGG	2026/12/04	2026-12-05	mmu04145	phagosome	Phagocytosis
+mmu:19345	19345	Rab5c	mouse	KEGG	2026/12/04	2026-12-05	mmu04145	phagosome	Phagocytosis
+mmu:19349	19349	Rab7	mouse	KEGG	2026/12/04	2026-12-05	mmu04145	phagosome	Phagocytosis
+mmu:19353	19353	Rac1	mouse	KEGG	2026/12/04	2026-12-05	mmu04145	phagosome	Phagocytosis
+mmu:19354	19354	Rac2	mouse	KEGG	2026/12/04	2026-12-05	mmu04145	phagosome	Phagocytosis
+mmu:20288	20288	Msr1	mouse	KEGG	2026/12/04	2026-12-05	mmu04145	phagosome	Phagocytosis
+mmu:20333	20333	Sec22b	mouse	KEGG	2026/12/04	2026-12-05	mmu04145	phagosome	Phagocytosis
+mmu:20335	20335	Sec61g	mouse	KEGG	2026/12/04	2026-12-05	mmu04145	phagosome	Phagocytosis
+mmu:20387	20387	Sftpa1	mouse	KEGG	2026/12/04	2026-12-05	mmu04145	phagosome	Phagocytosis
+mmu:20390	20390	Sftpd	mouse	KEGG	2026/12/04	2026-12-05	mmu04145	phagosome	Phagocytosis
+mmu:20619	20619	Snap23	mouse	KEGG	2026/12/04	2026-12-05	mmu04145	phagosome	Phagocytosis
+mmu:20778	20778	Scarb1	mouse	KEGG	2026/12/04	2026-12-05	mmu04145	phagosome	Phagocytosis
+mmu:20909	20909	Stx4a	mouse	KEGG	2026/12/04	2026-12-05	mmu04145	phagosome	Phagocytosis
+mmu:20955	20955	Vamp7	mouse	KEGG	2026/12/04	2026-12-05	mmu04145	phagosome	Phagocytosis
+mmu:20963	20963	Syk	mouse	KEGG	2026/12/04	2026-12-05	mmu04145	phagosome	Phagocytosis
+mmu:21354	21354	Tap1	mouse	KEGG	2026/12/04	2026-12-05	mmu04145	phagosome	Phagocytosis
+mmu:21355	21355	Tap2	mouse	KEGG	2026/12/04	2026-12-05	mmu04145	phagosome	Phagocytosis
+mmu:213575	213575	Dync2li1	mouse	KEGG	2026/12/04	2026-12-05	mmu04145	phagosome	Phagocytosis
+mmu:216238	216238	Eea1	mouse	KEGG	2026/12/04	2026-12-05	mmu04145	phagosome	Phagocytosis
+mmu:21648	21648	Dynlt1b	mouse	KEGG	2026/12/04	2026-12-05	mmu04145	phagosome	Phagocytosis
+mmu:218035	218035	Vps41	mouse	KEGG	2026/12/04	2026-12-05	mmu04145	phagosome	Phagocytosis
+mmu:21825	21825	Thbs1	mouse	KEGG	2026/12/04	2026-12-05	mmu04145	phagosome	Phagocytosis
+mmu:21826	21826	Thbs2	mouse	KEGG	2026/12/04	2026-12-05	mmu04145	phagosome	Phagocytosis
+mmu:21827	21827	Thbs3	mouse	KEGG	2026/12/04	2026-12-05	mmu04145	phagosome	Phagocytosis
+mmu:21828	21828	Thbs4	mouse	KEGG	2026/12/04	2026-12-05	mmu04145	phagosome	Phagocytosis
+mmu:21871	21871	Atp6v0a2	mouse	KEGG	2026/12/04	2026-12-05	mmu04145	phagosome	Phagocytosis
+mmu:21897	21897	Tlr1	mouse	KEGG	2026/12/04	2026-12-05	mmu04145	phagosome	Phagocytosis
+mmu:21898	21898	Tlr4	mouse	KEGG	2026/12/04	2026-12-05	mmu04145	phagosome	Phagocytosis
+mmu:21899	21899	Tlr6	mouse	KEGG	2026/12/04	2026-12-05	mmu04145	phagosome	Phagocytosis
+mmu:22142	22142	Tuba1a	mouse	KEGG	2026/12/04	2026-12-05	mmu04145	phagosome	Phagocytosis
+mmu:22143	22143	Tuba1b	mouse	KEGG	2026/12/04	2026-12-05	mmu04145	phagosome	Phagocytosis
+mmu:22144	22144	Tuba3a	mouse	KEGG	2026/12/04	2026-12-05	mmu04145	phagosome	Phagocytosis
+mmu:22145	22145	Tuba4a	mouse	KEGG	2026/12/04	2026-12-05	mmu04145	phagosome	Phagocytosis
+mmu:22146	22146	Tuba1c	mouse	KEGG	2026/12/04	2026-12-05	mmu04145	phagosome	Phagocytosis
+mmu:22147	22147	Tuba3b	mouse	KEGG	2026/12/04	2026-12-05	mmu04145	phagosome	Phagocytosis
+mmu:22151	22151	Tubb2a	mouse	KEGG	2026/12/04	2026-12-05	mmu04145	phagosome	Phagocytosis
+mmu:22152	22152	Tubb3	mouse	KEGG	2026/12/04	2026-12-05	mmu04145	phagosome	Phagocytosis
+mmu:22153	22153	Tubb4a	mouse	KEGG	2026/12/04	2026-12-05	mmu04145	phagosome	Phagocytosis
+mmu:22154	22154	Tubb5	mouse	KEGG	2026/12/04	2026-12-05	mmu04145	phagosome	Phagocytosis
+mmu:22318	22318	Vamp2	mouse	KEGG	2026/12/04	2026-12-05	mmu04145	phagosome	Phagocytosis
+mmu:22319	22319	Vamp3	mouse	KEGG	2026/12/04	2026-12-05	mmu04145	phagosome	Phagocytosis
+mmu:22428	22428	Dctn6	mouse	KEGG	2026/12/04	2026-12-05	mmu04145	phagosome	Phagocytosis
+mmu:224753	224753	H2-M10.4	mouse	KEGG	2026/12/04	2026-12-05	mmu04145	phagosome	Phagocytosis
+mmu:224754	224754	H2-M11	mouse	KEGG	2026/12/04	2026-12-05	mmu04145	phagosome	Phagocytosis
+mmu:224756	224756	H2-M1	mouse	KEGG	2026/12/04	2026-12-05	mmu04145	phagosome	Phagocytosis
+mmu:224761	224761	H2-M10.5	mouse	KEGG	2026/12/04	2026-12-05	mmu04145	phagosome	Phagocytosis
+mmu:225326	225326	Pik3c3	mouse	KEGG	2026/12/04	2026-12-05	mmu04145	phagosome	Phagocytosis
+mmu:226421	226421	Rab7b	mouse	KEGG	2026/12/04	2026-12-05	mmu04145	phagosome	Phagocytosis
+mmu:226977	226977	Actr1b	mouse	KEGG	2026/12/04	2026-12-05	mmu04145	phagosome	Phagocytosis
+mmu:227613	227613	Tubb4b	mouse	KEGG	2026/12/04	2026-12-05	mmu04145	phagosome	Phagocytosis
+mmu:228545	228545	Vps18	mouse	KEGG	2026/12/04	2026-12-05	mmu04145	phagosome	Phagocytosis
+mmu:228983	228983	Osbpl2	mouse	KEGG	2026/12/04	2026-12-05	mmu04145	phagosome	Phagocytosis
+mmu:231874	231874	Ccz1	mouse	KEGG	2026/12/04	2026-12-05	mmu04145	phagosome	Phagocytosis
+mmu:234663	234663	Dync1li2	mouse	KEGG	2026/12/04	2026-12-05	mmu04145	phagosome	Phagocytosis
+mmu:235040	235040	Atg4d	mouse	KEGG	2026/12/04	2026-12-05	mmu04145	phagosome	Phagocytosis
+mmu:235661	235661	Dync1li1	mouse	KEGG	2026/12/04	2026-12-05	mmu04145	phagosome	Phagocytosis
+mmu:238463	238463	Tubal3	mouse	KEGG	2026/12/04	2026-12-05	mmu04145	phagosome	Phagocytosis
+mmu:23855	23855	Defa17	mouse	KEGG	2026/12/04	2026-12-05	mmu04145	phagosome	Phagocytosis
+mmu:240095	240095	H2-M5	mouse	KEGG	2026/12/04	2026-12-05	mmu04145	phagosome	Phagocytosis
+mmu:24088	24088	Tlr2	mouse	KEGG	2026/12/04	2026-12-05	mmu04145	phagosome	Phagocytosis
+mmu:242341	242341	Atp6v0d2	mouse	KEGG	2026/12/04	2026-12-05	mmu04145	phagosome	Phagocytosis
+mmu:242557	242557	Atg4c	mouse	KEGG	2026/12/04	2026-12-05	mmu04145	phagosome	Phagocytosis
+mmu:246256	246256	Fcgr4	mouse	KEGG	2026/12/04	2026-12-05	mmu04145	phagosome	Phagocytosis
+mmu:269338	269338	Vps39	mouse	KEGG	2026/12/04	2026-12-05	mmu04145	phagosome	Phagocytosis
+mmu:270096	270096	Mon1b	mouse	KEGG	2026/12/04	2026-12-05	mmu04145	phagosome	Phagocytosis
+mmu:27060	27060	Tcirg1	mouse	KEGG	2026/12/04	2026-12-05	mmu04145	phagosome	Phagocytosis
+mmu:271457	271457	Rab5a	mouse	KEGG	2026/12/04	2026-12-05	mmu04145	phagosome	Phagocytosis
+mmu:276891	276891	Timd4	mouse	KEGG	2026/12/04	2026-12-05	mmu04145	phagosome	Phagocytosis
+mmu:280408	280408	Rilp	mouse	KEGG	2026/12/04	2026-12-05	mmu04145	phagosome	Phagocytosis
+mmu:329547	329547	Bpi	mouse	KEGG	2026/12/04	2026-12-05	mmu04145	phagosome	Phagocytosis
+mmu:333715	333715	H2-M10.2	mouse	KEGG	2026/12/04	2026-12-05	mmu04145	phagosome	Phagocytosis
+mmu:338375	338375	Atp6v1g3	mouse	KEGG	2026/12/04	2026-12-05	mmu04145	phagosome	Phagocytosis
+mmu:381091	381091	H2-Eb2	mouse	KEGG	2026/12/04	2026-12-05	mmu04145	phagosome	Phagocytosis
+mmu:382000	382000	Defa39	mouse	KEGG	2026/12/04	2026-12-05	mmu04145	phagosome	Phagocytosis
+mmu:382059	382059	Defa22	mouse	KEGG	2026/12/04	2026-12-05	mmu04145	phagosome	Phagocytosis
+mmu:399549	399549	H2-M10.6	mouse	KEGG	2026/12/04	2026-12-05	mmu04145	phagosome	Phagocytosis
+mmu:408058	408058	BC048507	mouse	KEGG	2026/12/04	2026-12-05	mmu04145	phagosome	Phagocytosis
+mmu:497114	497114	Defa23	mouse	KEGG	2026/12/04	2026-12-05	mmu04145	phagosome	Phagocytosis
+mmu:503491	503491	Defa24	mouse	KEGG	2026/12/04	2026-12-05	mmu04145	phagosome	Phagocytosis
+mmu:50701	50701	Elane	mouse	KEGG	2026/12/04	2026-12-05	mmu04145	phagosome	Phagocytosis
+mmu:53331	53331	Stx7	mouse	KEGG	2026/12/04	2026-12-05	mmu04145	phagosome	Phagocytosis
+mmu:53421	53421	Sec61a1	mouse	KEGG	2026/12/04	2026-12-05	mmu04145	phagosome	Phagocytosis
+mmu:53598	53598	Dctn3	mouse	KEGG	2026/12/04	2026-12-05	mmu04145	phagosome	Phagocytosis
+mmu:53857	53857	Tuba8	mouse	KEGG	2026/12/04	2026-12-05	mmu04145	phagosome	Phagocytosis
+mmu:54130	54130	Actr1a	mouse	KEGG	2026/12/04	2026-12-05	mmu04145	phagosome	Phagocytosis
+mmu:54411	54411	Atp6ap1	mouse	KEGG	2026/12/04	2026-12-05	mmu04145	phagosome	Phagocytosis
+mmu:545486	545486	Tubb1	mouse	KEGG	2026/12/04	2026-12-05	mmu04145	phagosome	Phagocytosis
+mmu:56208	56208	Becn1	mouse	KEGG	2026/12/04	2026-12-05	mmu04145	phagosome	Phagocytosis
+mmu:56444	56444	Actr10	mouse	KEGG	2026/12/04	2026-12-05	mmu04145	phagosome	Phagocytosis
+mmu:56455	56455	Dynll1	mouse	KEGG	2026/12/04	2026-12-05	mmu04145	phagosome	Phagocytosis
+mmu:56486	56486	Gabarap	mouse	KEGG	2026/12/04	2026-12-05	mmu04145	phagosome	Phagocytosis
+mmu:56644	56644	Clec7a	mouse	KEGG	2026/12/04	2026-12-05	mmu04145	phagosome	Phagocytosis
+mmu:56715	56715	Rabgef1	mouse	KEGG	2026/12/04	2026-12-05	mmu04145	phagosome	Phagocytosis
+mmu:57436	57436	Gabarapl1	mouse	KEGG	2026/12/04	2026-12-05	mmu04145	phagosome	Phagocytosis
+mmu:57743	57743	Sec61a2	mouse	KEGG	2026/12/04	2026-12-05	mmu04145	phagosome	Phagocytosis
+mmu:59288	59288	Dctn5	mouse	KEGG	2026/12/04	2026-12-05	mmu04145	phagosome	Phagocytosis
+mmu:626682	626682	Defa28	mouse	KEGG	2026/12/04	2026-12-05	mmu04145	phagosome	Phagocytosis
+mmu:626708	626708	Defa26	mouse	KEGG	2026/12/04	2026-12-05	mmu04145	phagosome	Phagocytosis
+mmu:630294	630294	H2-T25	mouse	KEGG	2026/12/04	2026-12-05	mmu04145	phagosome	Phagocytosis
+mmu:634825	634825	Defa38	mouse	KEGG	2026/12/04	2026-12-05	mmu04145	phagosome	Phagocytosis
+mmu:64291	64291	Osbpl1a	mouse	KEGG	2026/12/04	2026-12-05	mmu04145	phagosome	Phagocytosis
+mmu:66144	66144	Atp6v1f	mouse	KEGG	2026/12/04	2026-12-05	mmu04145	phagosome	Phagocytosis
+mmu:66212	66212	Sec61b	mouse	KEGG	2026/12/04	2026-12-05	mmu04145	phagosome	Phagocytosis
+mmu:66237	66237	Atp6v1g2	mouse	KEGG	2026/12/04	2026-12-05	mmu04145	phagosome	Phagocytosis
+mmu:66290	66290	Atp6v1g1	mouse	KEGG	2026/12/04	2026-12-05	mmu04145	phagosome	Phagocytosis
+mmu:66298	66298	Defa21	mouse	KEGG	2026/12/04	2026-12-05	mmu04145	phagosome	Phagocytosis
+mmu:66335	66335	Atp6v1c1	mouse	KEGG	2026/12/04	2026-12-05	mmu04145	phagosome	Phagocytosis
+mmu:665927	665927	Defa42	mouse	KEGG	2026/12/04	2026-12-05	mmu04145	phagosome	Phagocytosis
+mmu:665956	665956	Defa43	mouse	KEGG	2026/12/04	2026-12-05	mmu04145	phagosome	Phagocytosis
+mmu:66615	66615	Atg4b	mouse	KEGG	2026/12/04	2026-12-05	mmu04145	phagosome	Phagocytosis
+mmu:666468	666468	Atg4a	mouse	KEGG	2026/12/04	2026-12-05	mmu04145	phagosome	Phagocytosis
+mmu:66691	66691	Gapvd1	mouse	KEGG	2026/12/04	2026-12-05	mmu04145	phagosome	Phagocytosis
+mmu:66734	66734	Map1lc3a	mouse	KEGG	2026/12/04	2026-12-05	mmu04145	phagosome	Phagocytosis
+mmu:667977	667977	H2-T26	mouse	KEGG	2026/12/04	2026-12-05	mmu04145	phagosome	Phagocytosis
+mmu:67068	67068	Dynlrb1	mouse	KEGG	2026/12/04	2026-12-05	mmu04145	phagosome	Phagocytosis
+mmu:67117	67117	Dynlt3	mouse	KEGG	2026/12/04	2026-12-05	mmu04145	phagosome	Phagocytosis
+mmu:67443	67443	Map1lc3b	mouse	KEGG	2026/12/04	2026-12-05	mmu04145	phagosome	Phagocytosis
+mmu:67526	67526	Atg12	mouse	KEGG	2026/12/04	2026-12-05	mmu04145	phagosome	Phagocytosis
+mmu:67665	67665	Dctn4	mouse	KEGG	2026/12/04	2026-12-05	mmu04145	phagosome	Phagocytosis
+mmu:67841	67841	Atg3	mouse	KEGG	2026/12/04	2026-12-05	mmu04145	phagosome	Phagocytosis
+mmu:67951	67951	Tubb6	mouse	KEGG	2026/12/04	2026-12-05	mmu04145	phagosome	Phagocytosis
+mmu:68009	68009	Defa20	mouse	KEGG	2026/12/04	2026-12-05	mmu04145	phagosome	Phagocytosis
+mmu:68097	68097	Dynll2	mouse	KEGG	2026/12/04	2026-12-05	mmu04145	phagosome	Phagocytosis
+mmu:68395	68395	H2-Q8	mouse	KEGG	2026/12/04	2026-12-05	mmu04145	phagosome	Phagocytosis
+mmu:68775	68775	Atp6v1c2	mouse	KEGG	2026/12/04	2026-12-05	mmu04145	phagosome	Phagocytosis
+mmu:69142	69142	Cd209f	mouse	KEGG	2026/12/04	2026-12-05	mmu04145	phagosome	Phagocytosis
+mmu:69165	69165	Cd209b	mouse	KEGG	2026/12/04	2026-12-05	mmu04145	phagosome	Phagocytosis
+mmu:69654	69654	Dctn2	mouse	KEGG	2026/12/04	2026-12-05	mmu04145	phagosome	Phagocytosis
+mmu:69717	69717	Gm10499	mouse	KEGG	2026/12/04	2026-12-05	mmu04145	phagosome	Phagocytosis
+mmu:70192	70192	Cd209g	mouse	KEGG	2026/12/04	2026-12-05	mmu04145	phagosome	Phagocytosis
+mmu:71116	71116	Stx18	mouse	KEGG	2026/12/04	2026-12-05	mmu04145	phagosome	Phagocytosis
+mmu:71693	71693	Colec11	mouse	KEGG	2026/12/04	2026-12-05	mmu04145	phagosome	Phagocytosis
+mmu:71732	71732	Vps11	mouse	KEGG	2026/12/04	2026-12-05	mmu04145	phagosome	Phagocytosis
+mmu:72825	72825	Mon1a	mouse	KEGG	2026/12/04	2026-12-05	mmu04145	phagosome	Phagocytosis
+mmu:73683	73683	Atg16l2	mouse	KEGG	2026/12/04	2026-12-05	mmu04145	phagosome	Phagocytosis
+mmu:73710	73710	Tubb2b	mouse	KEGG	2026/12/04	2026-12-05	mmu04145	phagosome	Phagocytosis
+mmu:73834	73834	Atp6v1d	mouse	KEGG	2026/12/04	2026-12-05	mmu04145	phagosome	Phagocytosis
+mmu:74096	74096	Hvcn1	mouse	KEGG	2026/12/04	2026-12-05	mmu04145	phagosome	Phagocytosis
+mmu:74244	74244	Atg7	mouse	KEGG	2026/12/04	2026-12-05	mmu04145	phagosome	Phagocytosis
+mmu:74769	74769	Pik3cb	mouse	KEGG	2026/12/04	2026-12-05	mmu04145	phagosome	Phagocytosis
+mmu:74915	74915	Atp6v1e2	mouse	KEGG	2026/12/04	2026-12-05	mmu04145	phagosome	Phagocytosis
+mmu:75465	75465	Dynlrb2	mouse	KEGG	2026/12/04	2026-12-05	mmu04145	phagosome	Phagocytosis
+mmu:75669	75669	Pik3r4	mouse	KEGG	2026/12/04	2026-12-05	mmu04145	phagosome	Phagocytosis
+mmu:76252	76252	Atp6v0e2	mouse	KEGG	2026/12/04	2026-12-05	mmu04145	phagosome	Phagocytosis
+mmu:76768	76768	Alpi	mouse	KEGG	2026/12/04	2026-12-05	mmu04145	phagosome	Phagocytosis
+mmu:77040	77040	Atg16l1	mouse	KEGG	2026/12/04	2026-12-05	mmu04145	phagosome	Phagocytosis
+mmu:77397	77397	Lyz3	mouse	KEGG	2026/12/04	2026-12-05	mmu04145	phagosome	Phagocytosis
+mmu:77573	77573	Vps33a	mouse	KEGG	2026/12/04	2026-12-05	mmu04145	phagosome	Phagocytosis
+mmu:78610	78610	Uvrag	mouse	KEGG	2026/12/04	2026-12-05	mmu04145	phagosome	Phagocytosis
+mmu:80718	80718	Rab27b	mouse	KEGG	2026/12/04	2026-12-05	mmu04145	phagosome	Phagocytosis
+mmu:80743	80743	Vps16	mouse	KEGG	2026/12/04	2026-12-05	mmu04145	phagosome	Phagocytosis
+mmu:93739	93739	Gabarapl2	mouse	KEGG	2026/12/04	2026-12-05	mmu04145	phagosome	Phagocytosis
+rno:100360358	100360358	Lyset	rat	KEGG	2026/12/04	2026-12-05	rno04142	lysosome	Lysosome
+rno:100361543	100361543	Lamtor1l1	rat	KEGG	2026/12/04	2026-12-05	rno04142	lysosome	Lysosome
+rno:100362547	100362547	Ap1g2	rat	KEGG	2026/12/04	2026-12-05	rno04142	lysosome	Lysosome
+rno:102557303	102557303	Vamp9	rat	KEGG	2026/12/04	2026-12-05	rno04142	lysosome	Lysosome
+rno:116455	116455	Atp6v0a2	rat	KEGG	2026/12/04	2026-12-05	rno04142	lysosome	Lysosome
+rno:116500	116500	Snap29	rat	KEGG	2026/12/04	2026-12-05	rno04142	lysosome	Lysosome
+rno:116561	116561	Cltb	rat	KEGG	2026/12/04	2026-12-05	rno04142	lysosome	Lysosome
+rno:116563	116563	Ap2m1	rat	KEGG	2026/12/04	2026-12-05	rno04142	lysosome	Lysosome
+rno:116664	116664	Atp6v1f	rat	KEGG	2026/12/04	2026-12-05	rno04142	lysosome	Lysosome
+rno:117037	117037	Spam1	rat	KEGG	2026/12/04	2026-12-05	rno04142	lysosome	Lysosome
+rno:117043	117043	Rragb	rat	KEGG	2026/12/04	2026-12-05	rno04142	lysosome	Lysosome
+rno:117044	117044	Rraga	rat	KEGG	2026/12/04	2026-12-05	rno04142	lysosome	Lysosome
+rno:117106	117106	Scarb2	rat	KEGG	2026/12/04	2026-12-05	rno04142	lysosome	Lysosome
+rno:117596	117596	Atp6v1b2	rat	KEGG	2026/12/04	2026-12-05	rno04142	lysosome	Lysosome
+rno:140667	140667	Ap3m2	rat	KEGG	2026/12/04	2026-12-05	rno04142	lysosome	Lysosome
+rno:140670	140670	Ap2b1	rat	KEGG	2026/12/04	2026-12-05	rno04142	lysosome	Lysosome
+rno:155205	155205	Slc36a1	rat	KEGG	2026/12/04	2026-12-05	rno04142	lysosome	Lysosome
+rno:170667	170667	Atp6v0c	rat	KEGG	2026/12/04	2026-12-05	rno04142	lysosome	Lysosome
+rno:171126	171126	Ap3m1	rat	KEGG	2026/12/04	2026-12-05	rno04142	lysosome	Lysosome
+rno:171293	171293	Ctsd	rat	KEGG	2026/12/04	2026-12-05	rno04142	lysosome	Lysosome
+rno:171494	171494	Ap1g1	rat	KEGG	2026/12/04	2026-12-05	rno04142	lysosome	Lysosome
+rno:171575	171575	Dnase2	rat	KEGG	2026/12/04	2026-12-05	rno04142	lysosome	Lysosome
+rno:24162	24162	Acp2	rat	KEGG	2026/12/04	2026-12-05	rno04142	lysosome	Lysosome
+rno:24375	24375	Fuca1	rat	KEGG	2026/12/04	2026-12-05	rno04142	lysosome	Lysosome
+rno:24434	24434	Gusb	rat	KEGG	2026/12/04	2026-12-05	rno04142	lysosome	Lysosome
+rno:24591	24591	Neu1	rat	KEGG	2026/12/04	2026-12-05	rno04142	lysosome	Lysosome
+rno:246215	246215	Tpcn1	rat	KEGG	2026/12/04	2026-12-05	rno04142	lysosome	Lysosome
+rno:246235	246235	Slc36a2	rat	KEGG	2026/12/04	2026-12-05	rno04142	lysosome	Lysosome
+rno:246239	246239	Slc15a3	rat	KEGG	2026/12/04	2026-12-05	rno04142	lysosome	Lysosome
+rno:246280	246280	Slc15a4	rat	KEGG	2026/12/04	2026-12-05	rno04142	lysosome	Lysosome
+rno:24944	24944	Lamp2	rat	KEGG	2026/12/04	2026-12-05	rno04142	lysosome	Lysosome
+rno:25055	25055	Lipa	rat	KEGG	2026/12/04	2026-12-05	rno04142	lysosome	Lysosome
+rno:25094	25094	Mitf	rat	KEGG	2026/12/04	2026-12-05	rno04142	lysosome	Lysosome
+rno:25151	25151	Igf2r	rat	KEGG	2026/12/04	2026-12-05	rno04142	lysosome	Lysosome
+rno:25227	25227	Arsb	rat	KEGG	2026/12/04	2026-12-05	rno04142	lysosome	Lysosome
+rno:252853	252853	Stx17	rat	KEGG	2026/12/04	2026-12-05	rno04142	lysosome	Lysosome
+rno:252929	252929	Ctsz	rat	KEGG	2026/12/04	2026-12-05	rno04142	lysosome	Lysosome
+rno:25328	25328	Lamp1	rat	KEGG	2026/12/04	2026-12-05	rno04142	lysosome	Lysosome
+rno:25423	25423	Ctsc	rat	KEGG	2026/12/04	2026-12-05	rno04142	lysosome	Lysosome
+rno:25424	25424	Ctse	rat	KEGG	2026/12/04	2026-12-05	rno04142	lysosome	Lysosome
+rno:25425	25425	Ctsh	rat	KEGG	2026/12/04	2026-12-05	rno04142	lysosome	Lysosome
+rno:25479	25479	Vps35	rat	KEGG	2026/12/04	2026-12-05	rno04142	lysosome	Lysosome
+rno:25524	25524	Psap	rat	KEGG	2026/12/04	2026-12-05	rno04142	lysosome	Lysosome
+rno:25697	25697	Ctsl	rat	KEGG	2026/12/04	2026-12-05	rno04142	lysosome	Lysosome
+rno:25715	25715	Slc11a2	rat	KEGG	2026/12/04	2026-12-05	rno04142	lysosome	Lysosome
+rno:25732	25732	Acp5	rat	KEGG	2026/12/04	2026-12-05	rno04142	lysosome	Lysosome
+rno:259221	259221	Osbpl1a	rat	KEGG	2026/12/04	2026-12-05	rno04142	lysosome	Lysosome
+rno:266732	266732	Npc1	rat	KEGG	2026/12/04	2026-12-05	rno04142	lysosome	Lysosome
+rno:282838	282838	Gm2a	rat	KEGG	2026/12/04	2026-12-05	rno04142	lysosome	Lysosome
+rno:286898	286898	Npc2	rat	KEGG	2026/12/04	2026-12-05	rno04142	lysosome	Lysosome
+rno:286970	286970	Abca5	rat	KEGG	2026/12/04	2026-12-05	rno04142	lysosome	Lysosome
+rno:287061	287061	Rogdi	rat	KEGG	2026/12/04	2026-12-05	rno04142	lysosome	Lysosome
+rno:287134	287134	Gnptg	rat	KEGG	2026/12/04	2026-12-05	rno04142	lysosome	Lysosome
+rno:287435	287435	Cd68	rat	KEGG	2026/12/04	2026-12-05	rno04142	lysosome	Lysosome
+rno:287478	287478	Ctns	rat	KEGG	2026/12/04	2026-12-05	rno04142	lysosome	Lysosome
+rno:287871	287871	Rptor	rat	KEGG	2026/12/04	2026-12-05	rno04142	lysosome	Lysosome
+rno:288371	288371	Mcoln1	rat	KEGG	2026/12/04	2026-12-05	rno04142	lysosome	Lysosome
+rno:288666	288666	Vps29	rat	KEGG	2026/12/04	2026-12-05	rno04142	lysosome	Lysosome
+rno:288785	288785	Bloc1s1	rat	KEGG	2026/12/04	2026-12-05	rno04142	lysosome	Lysosome
+rno:289407	289407	Atp6v1g3	rat	KEGG	2026/12/04	2026-12-05	rno04142	lysosome	Lysosome
+rno:289720	289720	Psapl1	rat	KEGG	2026/12/04	2026-12-05	rno04142	lysosome	Lysosome
+rno:290257	290257	Ctsg	rat	KEGG	2026/12/04	2026-12-05	rno04142	lysosome	Lysosome
+rno:290923	290923	Aga	rat	KEGG	2026/12/04	2026-12-05	rno04142	lysosome	Lysosome
+rno:29174	29174	Ctsj	rat	KEGG	2026/12/04	2026-12-05	rno04142	lysosome	Lysosome
+rno:29175	29175	Ctsk	rat	KEGG	2026/12/04	2026-12-05	rno04142	lysosome	Lysosome
+rno:29186	29186	Cd63	rat	KEGG	2026/12/04	2026-12-05	rno04142	lysosome	Lysosome
+rno:291969	291969	Atp6v0d1	rat	KEGG	2026/12/04	2026-12-05	rno04142	lysosome	Lysosome
+rno:292073	292073	Galns	rat	KEGG	2026/12/04	2026-12-05	rno04142	lysosome	Lysosome
+rno:292168	292168	Mcoln2	rat	KEGG	2026/12/04	2026-12-05	rno04142	lysosome	Lysosome
+rno:29233	29233	Clcn7	rat	KEGG	2026/12/04	2026-12-05	rno04142	lysosome	Lysosome
+rno:292485	292485	Fuca2	rat	KEGG	2026/12/04	2026-12-05	rno04142	lysosome	Lysosome
+rno:292887	292887	Akt1s1	rat	KEGG	2026/12/04	2026-12-05	rno04142	lysosome	Lysosome
+rno:293455	293455	Gga2	rat	KEGG	2026/12/04	2026-12-05	rno04142	lysosome	Lysosome
+rno:293485	293485	Cln3	rat	KEGG	2026/12/04	2026-12-05	rno04142	lysosome	Lysosome
+rno:293650	293650	Tcirg1	rat	KEGG	2026/12/04	2026-12-05	rno04142	lysosome	Lysosome
+rno:293676	293676	Ctsw	rat	KEGG	2026/12/04	2026-12-05	rno04142	lysosome	Lysosome
+rno:293938	293938	Bloc1s2	rat	KEGG	2026/12/04	2026-12-05	rno04142	lysosome	Lysosome
+rno:294012	294012	Borcs7	rat	KEGG	2026/12/04	2026-12-05	rno04142	lysosome	Lysosome
+rno:29411	29411	Ppt1	rat	KEGG	2026/12/04	2026-12-05	rno04142	lysosome	Lysosome
+rno:29448	29448	Rab7a	rat	KEGG	2026/12/04	2026-12-05	rno04142	lysosome	Lysosome
+rno:294673	294673	Hexb	rat	KEGG	2026/12/04	2026-12-05	rno04142	lysosome	Lysosome
+rno:295217	295217	Snapin	rat	KEGG	2026/12/04	2026-12-05	rno04142	lysosome	Lysosome
+rno:295234	295234	Lamtor2	rat	KEGG	2026/12/04	2026-12-05	rno04142	lysosome	Lysosome
+rno:295357	295357	Lamtor5	rat	KEGG	2026/12/04	2026-12-05	rno04142	lysosome	Lysosome
+rno:296083	296083	Vps18	rat	KEGG	2026/12/04	2026-12-05	rno04142	lysosome	Lysosome
+rno:296159	296159	Vps16	rat	KEGG	2026/12/04	2026-12-05	rno04142	lysosome	Lysosome
+rno:296370	296370	Ctsa	rat	KEGG	2026/12/04	2026-12-05	rno04142	lysosome	Lysosome
+rno:296461	296461	Osbpl2	rat	KEGG	2026/12/04	2026-12-05	rno04142	lysosome	Lysosome
+rno:296600	296600	Slc2a6	rat	KEGG	2026/12/04	2026-12-05	rno04142	lysosome	Lysosome
+rno:29663	29663	Ap1b1	rat	KEGG	2026/12/04	2026-12-05	rno04142	lysosome	Lysosome
+rno:296981	296981	Atp6v0a4	rat	KEGG	2026/12/04	2026-12-05	rno04142	lysosome	Lysosome
+rno:297566	297566	Atp6v1e1	rat	KEGG	2026/12/04	2026-12-05	rno04142	lysosome	Lysosome
+rno:29757	29757	Atp6v0a1	rat	KEGG	2026/12/04	2026-12-05	rno04142	lysosome	Lysosome
+rno:297797	297797	Atp6v1h	rat	KEGG	2026/12/04	2026-12-05	rno04142	lysosome	Lysosome
+rno:297932	297932	Atp6v0d2	rat	KEGG	2026/12/04	2026-12-05	rno04142	lysosome	Lysosome
+rno:297960	297960	Rragd	rat	KEGG	2026/12/04	2026-12-05	rno04142	lysosome	Lysosome
+rno:298103	298103	Atp6v1g1	rat	KEGG	2026/12/04	2026-12-05	rno04142	lysosome	Lysosome
+rno:298451	298451	Atp6v0b	rat	KEGG	2026/12/04	2026-12-05	rno04142	lysosome	Lysosome
+rno:298514	298514	Rragc	rat	KEGG	2026/12/04	2026-12-05	rno04142	lysosome	Lysosome
+rno:298875	298875	Laptm4a	rat	KEGG	2026/12/04	2026-12-05	rno04142	lysosome	Lysosome
+rno:299159	299159	Atp6v1d	rat	KEGG	2026/12/04	2026-12-05	rno04142	lysosome	Lysosome
+rno:299825	299825	Gns	rat	KEGG	2026/12/04	2026-12-05	rno04142	lysosome	Lysosome
+rno:299971	299971	Atp6v1c1	rat	KEGG	2026/12/04	2026-12-05	rno04142	lysosome	Lysosome
+rno:300066	300066	Gga1	rat	KEGG	2026/12/04	2026-12-05	rno04142	lysosome	Lysosome
+rno:300472	300472	Vps26b	rat	KEGG	2026/12/04	2026-12-05	rno04142	lysosome	Lysosome
+rno:300757	300757	Hexa	rat	KEGG	2026/12/04	2026-12-05	rno04142	lysosome	Lysosome
+rno:300993	300993	Hyal3	rat	KEGG	2026/12/04	2026-12-05	rno04142	lysosome	Lysosome
+rno:302290	302290	Ap3s1	rat	KEGG	2026/12/04	2026-12-05	rno04142	lysosome	Lysosome
+rno:302671	302671	Ap1s2	rat	KEGG	2026/12/04	2026-12-05	rno04142	lysosome	Lysosome
+rno:302986	302986	Telo2	rat	KEGG	2026/12/04	2026-12-05	rno04142	lysosome	Lysosome
+rno:303148	303148	Slc36a3	rat	KEGG	2026/12/04	2026-12-05	rno04142	lysosome	Lysosome
+rno:303497	303497	Osbpl7	rat	KEGG	2026/12/04	2026-12-05	rno04142	lysosome	Lysosome
+rno:303584	303584	Plekhm1	rat	KEGG	2026/12/04	2026-12-05	rno04142	lysosome	Lysosome
+rno:303631	303631	Arsg	rat	KEGG	2026/12/04	2026-12-05	rno04142	lysosome	Lysosome
+rno:303801	303801	Lamp3	rat	KEGG	2026/12/04	2026-12-05	rno04142	lysosome	Lysosome
+rno:304344	304344	Ap4m1	rat	KEGG	2026/12/04	2026-12-05	rno04142	lysosome	Lysosome
+rno:305623	305623	Tmem175	rat	KEGG	2026/12/04	2026-12-05	rno04142	lysosome	Lysosome
+rno:305861	305861	Ap5m1	rat	KEGG	2026/12/04	2026-12-05	rno04142	lysosome	Lysosome
+rno:306128	306128	Cln5	rat	KEGG	2026/12/04	2026-12-05	rno04142	lysosome	Lysosome
+rno:306332	306332	Ap1m1	rat	KEGG	2026/12/04	2026-12-05	rno04142	lysosome	Lysosome
+rno:306619	306619	Cln8	rat	KEGG	2026/12/04	2026-12-05	rno04142	lysosome	Lysosome
+rno:306720	306720	Ctsm	rat	KEGG	2026/12/04	2026-12-05	rno04142	lysosome	Lysosome
+rno:306868	306868	Bloc1s5	rat	KEGG	2026/12/04	2026-12-05	rno04142	lysosome	Lysosome
+rno:306991	306991	Vps41	rat	KEGG	2026/12/04	2026-12-05	rno04142	lysosome	Lysosome
+rno:307429	307429	Dmxl1	rat	KEGG	2026/12/04	2026-12-05	rno04142	lysosome	Lysosome
+rno:307901	307901	Meak7	rat	KEGG	2026/12/04	2026-12-05	rno04142	lysosome	Lysosome
+rno:308022	308022	Mcoln3	rat	KEGG	2026/12/04	2026-12-05	rno04142	lysosome	Lysosome
+rno:308578	308578	Ap2a1	rat	KEGG	2026/12/04	2026-12-05	rno04142	lysosome	Lysosome
+rno:308777	308777	Ap3b2	rat	KEGG	2026/12/04	2026-12-05	rno04142	lysosome	Lysosome
+rno:308869	308869	Lamtor1	rat	KEGG	2026/12/04	2026-12-05	rno04142	lysosome	Lysosome
+rno:308909	308909	Smpd1	rat	KEGG	2026/12/04	2026-12-05	rno04142	lysosome	Lysosome
+rno:309139	309139	Tpcn2	rat	KEGG	2026/12/04	2026-12-05	rno04142	lysosome	Lysosome
+rno:309243	309243	Vps13a	rat	KEGG	2026/12/04	2026-12-05	rno04142	lysosome	Lysosome
+rno:309855	309855	Fig4	rat	KEGG	2026/12/04	2026-12-05	rno04142	lysosome	Lysosome
+rno:309969	309969	Ap3b1	rat	KEGG	2026/12/04	2026-12-05	rno04142	lysosome	Lysosome
+rno:310091	310091	Slc38a9	rat	KEGG	2026/12/04	2026-12-05	rno04142	lysosome	Lysosome
+rno:310166	310166	Cln5l1	rat	KEGG	2026/12/04	2026-12-05	rno04142	lysosome	Lysosome
+rno:310746	310746	Ap4b1	rat	KEGG	2026/12/04	2026-12-05	rno04142	lysosome	Lysosome
+rno:310864	310864	Manba	rat	KEGG	2026/12/04	2026-12-05	rno04142	lysosome	Lysosome
+rno:311129	311129	Osbpl6	rat	KEGG	2026/12/04	2026-12-05	rno04142	lysosome	Lysosome
+rno:311372	311372	Spg11	rat	KEGG	2026/12/04	2026-12-05	rno04142	lysosome	Lysosome
+rno:311404	311404	Ap4e1	rat	KEGG	2026/12/04	2026-12-05	rno04142	lysosome	Lysosome
+rno:311730	311730	Gpr155	rat	KEGG	2026/12/04	2026-12-05	rno04142	lysosome	Lysosome
+rno:312488	312488	Atp6v1b1	rat	KEGG	2026/12/04	2026-12-05	rno04142	lysosome	Lysosome
+rno:312689	312689	M6pr	rat	KEGG	2026/12/04	2026-12-05	rno04142	lysosome	Lysosome
+rno:314265	314265	Zfyve26	rat	KEGG	2026/12/04	2026-12-05	rno04142	lysosome	Lysosome
+rno:314360	314360	Galc	rat	KEGG	2026/12/04	2026-12-05	rno04142	lysosome	Lysosome
+rno:314633	314633	Ap3d1	rat	KEGG	2026/12/04	2026-12-05	rno04142	lysosome	Lysosome
+rno:314979	314979	Deptor	rat	KEGG	2026/12/04	2026-12-05	rno04142	lysosome	Lysosome
+rno:315047	315047	Laptm4b	rat	KEGG	2026/12/04	2026-12-05	rno04142	lysosome	Lysosome
+rno:315165	315165	Naga	rat	KEGG	2026/12/04	2026-12-05	rno04142	lysosome	Lysosome
+rno:315222	315222	Arsa	rat	KEGG	2026/12/04	2026-12-05	rno04142	lysosome	Lysosome
+rno:315439	315439	Slc36a4	rat	KEGG	2026/12/04	2026-12-05	rno04142	lysosome	Lysosome
+rno:315600	315600	Vps11	rat	KEGG	2026/12/04	2026-12-05	rno04142	lysosome	Lysosome
+rno:315676	315676	Dmxl2	rat	KEGG	2026/12/04	2026-12-05	rno04142	lysosome	Lysosome
+rno:315746	315746	Cln6	rat	KEGG	2026/12/04	2026-12-05	rno04142	lysosome	Lysosome
+rno:316033	316033	Glb1	rat	KEGG	2026/12/04	2026-12-05	rno04142	lysosome	Lysosome
+rno:316214	316214	Tfeb	rat	KEGG	2026/12/04	2026-12-05	rno04142	lysosome	Lysosome
+rno:316457	316457	Pikfyve	rat	KEGG	2026/12/04	2026-12-05	rno04142	lysosome	Lysosome
+rno:316519	316519	Slc11a1	rat	KEGG	2026/12/04	2026-12-05	rno04142	lysosome	Lysosome
+rno:317376	317376	Tfe3	rat	KEGG	2026/12/04	2026-12-05	rno04142	lysosome	Lysosome
+rno:317468	317468	Tlr7	rat	KEGG	2026/12/04	2026-12-05	rno04142	lysosome	Lysosome
+rno:317630	317630	Bloc1s6	rat	KEGG	2026/12/04	2026-12-05	rno04142	lysosome	Lysosome
+rno:338457	338457	Tlr9	rat	KEGG	2026/12/04	2026-12-05	rno04142	lysosome	Lysosome
+rno:353307	353307	Slc29a3	rat	KEGG	2026/12/04	2026-12-05	rno04142	lysosome	Lysosome
+rno:360476	360476	Nagpa	rat	KEGG	2026/12/04	2026-12-05	rno04142	lysosome	Lysosome
+rno:360630	360630	Naglu	rat	KEGG	2026/12/04	2026-12-05	rno04142	lysosome	Lysosome
+rno:360658	360658	Gga3	rat	KEGG	2026/12/04	2026-12-05	rno04142	lysosome	Lysosome
+rno:360776	360776	Lamtor4	rat	KEGG	2026/12/04	2026-12-05	rno04142	lysosome	Lysosome
+rno:360785	360785	Ap1s1	rat	KEGG	2026/12/04	2026-12-05	rno04142	lysosome	Lysosome
+rno:360904	360904	Idua	rat	KEGG	2026/12/04	2026-12-05	rno04142	lysosome	Lysosome
+rno:361063	361063	Entpd4	rat	KEGG	2026/12/04	2026-12-05	rno04142	lysosome	Lysosome
+rno:361165	361165	Hgsnat	rat	KEGG	2026/12/04	2026-12-05	rno04142	lysosome	Lysosome
+rno:361378	361378	Man2b1	rat	KEGG	2026/12/04	2026-12-05	rno04142	lysosome	Lysosome
+rno:361401	361401	Pla2g15	rat	KEGG	2026/12/04	2026-12-05	rno04142	lysosome	Lysosome
+rno:361686	361686	Osbpl5	rat	KEGG	2026/12/04	2026-12-05	rno04142	lysosome	Lysosome
+rno:361704	361704	Ctsf	rat	KEGG	2026/12/04	2026-12-05	rno04142	lysosome	Lysosome
+rno:361709	361709	Ap5b1	rat	KEGG	2026/12/04	2026-12-05	rno04142	lysosome	Lysosome
+rno:361846	361846	Vps26a	rat	KEGG	2026/12/04	2026-12-05	rno04142	lysosome	Lysosome
+rno:361939	361939	Mfsd8	rat	KEGG	2026/12/04	2026-12-05	rno04142	lysosome	Lysosome
+rno:362045	362045	Lamtor3	rat	KEGG	2026/12/04	2026-12-05	rno04142	lysosome	Lysosome
+rno:362199	362199	Vps39	rat	KEGG	2026/12/04	2026-12-05	rno04142	lysosome	Lysosome
+rno:362220	362220	Lamp5	rat	KEGG	2026/12/04	2026-12-05	rno04142	lysosome	Lysosome
+rno:362360	362360	Osbpl3	rat	KEGG	2026/12/04	2026-12-05	rno04142	lysosome	Lysosome
+rno:362409	362409	Sumf1	rat	KEGG	2026/12/04	2026-12-05	rno04142	lysosome	Lysosome
+rno:362452	362452	Borcs5	rat	KEGG	2026/12/04	2026-12-05	rno04142	lysosome	Lysosome
+rno:362802	362802	Atp6v1c2	rat	KEGG	2026/12/04	2026-12-05	rno04142	lysosome	Lysosome
+rno:362865	362865	Gnptab	rat	KEGG	2026/12/04	2026-12-05	rno04142	lysosome	Lysosome
+rno:363087	363087	Vps13c	rat	KEGG	2026/12/04	2026-12-05	rno04142	lysosome	Lysosome
+rno:363103	363103	Slc17a5	rat	KEGG	2026/12/04	2026-12-05	rno04142	lysosome	Lysosome
+rno:363494	363494	Gla	rat	KEGG	2026/12/04	2026-12-05	rno04142	lysosome	Lysosome
+rno:363513	363513	Ids	rat	KEGG	2026/12/04	2026-12-05	rno04142	lysosome	Lysosome
+rno:364183	364183	Bloc1s4	rat	KEGG	2026/12/04	2026-12-05	rno04142	lysosome	Lysosome
+rno:364594	364594	Tlr3	rat	KEGG	2026/12/04	2026-12-05	rno04142	lysosome	Lysosome
+rno:365410	365410	Osbp	rat	KEGG	2026/12/04	2026-12-05	rno04142	lysosome	Lysosome
+rno:366545	366545	Atp6v1e2	rat	KEGG	2026/12/04	2026-12-05	rno04142	lysosome	Lysosome
+rno:366618	366618	Ap4s1	rat	KEGG	2026/12/04	2026-12-05	rno04142	lysosome	Lysosome
+rno:367038	367038	Ap1m2	rat	KEGG	2026/12/04	2026-12-05	rno04142	lysosome	Lysosome
+rno:367166	367166	Hyal1	rat	KEGG	2026/12/04	2026-12-05	rno04142	lysosome	Lysosome
+rno:367304	367304	Ap1s3	rat	KEGG	2026/12/04	2026-12-05	rno04142	lysosome	Lysosome
+rno:367562	367562	Gaa	rat	KEGG	2026/12/04	2026-12-05	rno04142	lysosome	Lysosome
+rno:368044	368044	Atp6v1g2	rat	KEGG	2026/12/04	2026-12-05	rno04142	lysosome	Lysosome
+rno:404783	404783	Hyal4	rat	KEGG	2026/12/04	2026-12-05	rno04142	lysosome	Lysosome
+rno:436582	436582	Atp6v0e2	rat	KEGG	2026/12/04	2026-12-05	rno04142	lysosome	Lysosome
+rno:497934	497934	Borcs6	rat	KEGG	2026/12/04	2026-12-05	rno04142	lysosome	Lysosome
+rno:498234	498234	Arl8a	rat	KEGG	2026/12/04	2026-12-05	rno04142	lysosome	Lysosome
+rno:498606	498606	Kxd1	rat	KEGG	2026/12/04	2026-12-05	rno04142	lysosome	Lysosome
+rno:498995	498995	Ncoa7	rat	KEGG	2026/12/04	2026-12-05	rno04142	lysosome	Lysosome
+rno:499474	499474	Ostm1	rat	KEGG	2026/12/04	2026-12-05	rno04142	lysosome	Lysosome
+rno:499893	499893	Ap5s1	rat	KEGG	2026/12/04	2026-12-05	rno04142	lysosome	Lysosome
+rno:499935	499935	Tti1	rat	KEGG	2026/12/04	2026-12-05	rno04142	lysosome	Lysosome
+rno:500051	500051	Hyal6	rat	KEGG	2026/12/04	2026-12-05	rno04142	lysosome	Lysosome
+rno:500052	500052	Hyal5	rat	KEGG	2026/12/04	2026-12-05	rno04142	lysosome	Lysosome
+rno:500282	500282	Arl8b	rat	KEGG	2026/12/04	2026-12-05	rno04142	lysosome	Lysosome
+rno:501686	501686	Atp6v1g1l1	rat	KEGG	2026/12/04	2026-12-05	rno04142	lysosome	Lysosome
+rno:50654	50654	Ctss	rat	KEGG	2026/12/04	2026-12-05	rno04142	lysosome	Lysosome
+rno:54241	54241	Cltc	rat	KEGG	2026/12/04	2026-12-05	rno04142	lysosome	Lysosome
+rno:54398	54398	Ppt2	rat	KEGG	2026/12/04	2026-12-05	rno04142	lysosome	Lysosome
+rno:56718	56718	Mtor	rat	KEGG	2026/12/04	2026-12-05	rno04142	lysosome	Lysosome
+rno:59296	59296	Dnase2b	rat	KEGG	2026/12/04	2026-12-05	rno04142	lysosome	Lysosome
+rno:60575	60575	Napsa	rat	KEGG	2026/12/04	2026-12-05	rno04142	lysosome	Lysosome
+rno:63865	63865	Lgmn	rat	KEGG	2026/12/04	2026-12-05	rno04142	lysosome	Lysosome
+rno:63886	63886	Abcb9	rat	KEGG	2026/12/04	2026-12-05	rno04142	lysosome	Lysosome
+rno:63997	63997	Slc29a1	rat	KEGG	2026/12/04	2026-12-05	rno04142	lysosome	Lysosome
+rno:641386	641386	Ap5z1	rat	KEGG	2026/12/04	2026-12-05	rno04142	lysosome	Lysosome
+rno:641528	641528	Dtnbp1	rat	KEGG	2026/12/04	2026-12-05	rno04142	lysosome	Lysosome
+rno:64226	64226	Mlst8	rat	KEGG	2026/12/04	2026-12-05	rno04142	lysosome	Lysosome
+rno:64468	64468	Hyal2	rat	KEGG	2026/12/04	2026-12-05	rno04142	lysosome	Lysosome
+rno:64529	64529	Ctsb	rat	KEGG	2026/12/04	2026-12-05	rno04142	lysosome	Lysosome
+rno:65046	65046	Ap2s1	rat	KEGG	2026/12/04	2026-12-05	rno04142	lysosome	Lysosome
+rno:65081	65081	Vps33a	rat	KEGG	2026/12/04	2026-12-05	rno04142	lysosome	Lysosome
+rno:65161	65161	Litaf	rat	KEGG	2026/12/04	2026-12-05	rno04142	lysosome	Lysosome
+rno:65194	65194	Slc29a2	rat	KEGG	2026/12/04	2026-12-05	rno04142	lysosome	Lysosome
+rno:66031	66031	Wdr7	rat	KEGG	2026/12/04	2026-12-05	rno04142	lysosome	Lysosome
+rno:680476	680476	Bloc1s3	rat	KEGG	2026/12/04	2026-12-05	rno04142	lysosome	Lysosome
+rno:683402	683402	Ap3s2	rat	KEGG	2026/12/04	2026-12-05	rno04142	lysosome	Lysosome
+rno:684440	684440	Tlr8	rat	KEGG	2026/12/04	2026-12-05	rno04142	lysosome	Lysosome
+rno:684529	684529	Ctso	rat	KEGG	2026/12/04	2026-12-05	rno04142	lysosome	Lysosome
+rno:684536	684536	Gba1	rat	KEGG	2026/12/04	2026-12-05	rno04142	lysosome	Lysosome
+rno:685232	685232	Atp6v1a	rat	KEGG	2026/12/04	2026-12-05	rno04142	lysosome	Lysosome
+rno:688293	688293	Sgsh	rat	KEGG	2026/12/04	2026-12-05	rno04142	lysosome	Lysosome
+rno:688966	688966	Borcs8	rat	KEGG	2026/12/04	2026-12-05	rno04142	lysosome	Lysosome
+rno:79248	79248	Abca2	rat	KEGG	2026/12/04	2026-12-05	rno04142	lysosome	Lysosome
+rno:81637	81637	Ap2a2	rat	KEGG	2026/12/04	2026-12-05	rno04142	lysosome	Lysosome
+rno:81652	81652	Ctbs	rat	KEGG	2026/12/04	2026-12-05	rno04142	lysosome	Lysosome
+rno:83534	83534	Tpp1	rat	KEGG	2026/12/04	2026-12-05	rno04142	lysosome	Lysosome
+rno:83576	83576	Sort1	rat	KEGG	2026/12/04	2026-12-05	rno04142	lysosome	Lysosome
+rno:83615	83615	Atp6ap1	rat	KEGG	2026/12/04	2026-12-05	rno04142	lysosome	Lysosome
+rno:83689	83689	Cd164	rat	KEGG	2026/12/04	2026-12-05	rno04142	lysosome	Lysosome
+rno:83730	83730	Vamp8	rat	KEGG	2026/12/04	2026-12-05	rno04142	lysosome	Lysosome
+rno:83800	83800	Clta	rat	KEGG	2026/12/04	2026-12-05	rno04142	lysosome	Lysosome
+rno:84431	84431	Asah1	rat	KEGG	2026/12/04	2026-12-05	rno04142	lysosome	Lysosome
+rno:85491	85491	Vamp7	rat	KEGG	2026/12/04	2026-12-05	rno04142	lysosome	Lysosome
+rno:89783	89783	Laptm5	rat	KEGG	2026/12/04	2026-12-05	rno04142	lysosome	Lysosome
+rno:94170	94170	Atp6v0e1	rat	KEGG	2026/12/04	2026-12-05	rno04142	lysosome	Lysosome
+mmu:100561	100561	Slc15a4	mouse	KEGG	2026/12/04	2026-12-05	mmu04142	lysosome	Lysosome
+mmu:100862375	100862375	Entpd4b	mouse	KEGG	2026/12/04	2026-12-05	mmu04142	lysosome	Lysosome
+mmu:102639650	102639650	Vamp9	mouse	KEGG	2026/12/04	2026-12-05	mmu04142	lysosome	Lysosome
+mmu:103199	103199	Fig4	mouse	KEGG	2026/12/04	2026-12-05	mmu04142	lysosome	Lysosome
+mmu:104082	104082	Wdr7	mouse	KEGG	2026/12/04	2026-12-05	mmu04142	lysosome	Lysosome
+mmu:106039	106039	Gga1	mouse	KEGG	2026/12/04	2026-12-05	mmu04142	lysosome	Lysosome
+mmu:108011	108011	Ap4e1	mouse	KEGG	2026/12/04	2026-12-05	mmu04142	lysosome	Lysosome
+mmu:108012	108012	Ap1s2	mouse	KEGG	2026/12/04	2026-12-05	mmu04142	lysosome	Lysosome
+mmu:108664	108664	Atp6v1h	mouse	KEGG	2026/12/04	2026-12-05	mmu04142	lysosome	Lysosome
+mmu:109685	109685	Hyal3	mouse	KEGG	2026/12/04	2026-12-05	mmu04142	lysosome	Lysosome
+mmu:110006	110006	Gusb	mouse	KEGG	2026/12/04	2026-12-05	mmu04142	lysosome	Lysosome
+mmu:110173	110173	Manba	mouse	KEGG	2026/12/04	2026-12-05	mmu04142	lysosome	Lysosome
+mmu:110935	110935	Atp6v1b1	mouse	KEGG	2026/12/04	2026-12-05	mmu04142	lysosome	Lysosome
+mmu:11305	11305	Abca2	mouse	KEGG	2026/12/04	2026-12-05	mmu04142	lysosome	Lysosome
+mmu:114128	114128	Laptm4b	mouse	KEGG	2026/12/04	2026-12-05	mmu04142	lysosome	Lysosome
+mmu:114143	114143	Atp6v0b	mouse	KEGG	2026/12/04	2026-12-05	mmu04142	lysosome	Lysosome
+mmu:11432	11432	Acp2	mouse	KEGG	2026/12/04	2026-12-05	mmu04142	lysosome	Lysosome
+mmu:11433	11433	Acp5	mouse	KEGG	2026/12/04	2026-12-05	mmu04142	lysosome	Lysosome
+mmu:11593	11593	Aga	mouse	KEGG	2026/12/04	2026-12-05	mmu04142	lysosome	Lysosome
+mmu:11605	11605	Gla	mouse	KEGG	2026/12/04	2026-12-05	mmu04142	lysosome	Lysosome
+mmu:117197	117197	Bloc1s4	mouse	KEGG	2026/12/04	2026-12-05	mmu04142	lysosome	Lysosome
+mmu:11764	11764	Ap1b1	mouse	KEGG	2026/12/04	2026-12-05	mmu04142	lysosome	Lysosome
+mmu:11765	11765	Ap1g1	mouse	KEGG	2026/12/04	2026-12-05	mmu04142	lysosome	Lysosome
+mmu:11766	11766	Ap1g2	mouse	KEGG	2026/12/04	2026-12-05	mmu04142	lysosome	Lysosome
+mmu:11767	11767	Ap1m1	mouse	KEGG	2026/12/04	2026-12-05	mmu04142	lysosome	Lysosome
+mmu:11768	11768	Ap1m2	mouse	KEGG	2026/12/04	2026-12-05	mmu04142	lysosome	Lysosome
+mmu:11769	11769	Ap1s1	mouse	KEGG	2026/12/04	2026-12-05	mmu04142	lysosome	Lysosome
+mmu:11771	11771	Ap2a1	mouse	KEGG	2026/12/04	2026-12-05	mmu04142	lysosome	Lysosome
+mmu:11772	11772	Ap2a2	mouse	KEGG	2026/12/04	2026-12-05	mmu04142	lysosome	Lysosome
+mmu:11773	11773	Ap2m1	mouse	KEGG	2026/12/04	2026-12-05	mmu04142	lysosome	Lysosome
+mmu:11774	11774	Ap3b1	mouse	KEGG	2026/12/04	2026-12-05	mmu04142	lysosome	Lysosome
+mmu:11775	11775	Ap3b2	mouse	KEGG	2026/12/04	2026-12-05	mmu04142	lysosome	Lysosome
+mmu:11776	11776	Ap3d1	mouse	KEGG	2026/12/04	2026-12-05	mmu04142	lysosome	Lysosome
+mmu:11777	11777	Ap3s1	mouse	KEGG	2026/12/04	2026-12-05	mmu04142	lysosome	Lysosome
+mmu:11778	11778	Ap3s2	mouse	KEGG	2026/12/04	2026-12-05	mmu04142	lysosome	Lysosome
+mmu:11781	11781	Ap4m1	mouse	KEGG	2026/12/04	2026-12-05	mmu04142	lysosome	Lysosome
+mmu:11782	11782	Ap4s1	mouse	KEGG	2026/12/04	2026-12-05	mmu04142	lysosome	Lysosome
+mmu:11881	11881	Arsb	mouse	KEGG	2026/12/04	2026-12-05	mmu04142	lysosome	Lysosome
+mmu:11883	11883	Arsa	mouse	KEGG	2026/12/04	2026-12-05	mmu04142	lysosome	Lysosome
+mmu:11886	11886	Asah1	mouse	KEGG	2026/12/04	2026-12-05	mmu04142	lysosome	Lysosome
+mmu:11964	11964	Atp6v1a	mouse	KEGG	2026/12/04	2026-12-05	mmu04142	lysosome	Lysosome
+mmu:11966	11966	Atp6v1b2	mouse	KEGG	2026/12/04	2026-12-05	mmu04142	lysosome	Lysosome
+mmu:11972	11972	Atp6v0d1	mouse	KEGG	2026/12/04	2026-12-05	mmu04142	lysosome	Lysosome
+mmu:11973	11973	Atp6v1e1	mouse	KEGG	2026/12/04	2026-12-05	mmu04142	lysosome	Lysosome
+mmu:11974	11974	Atp6v0e	mouse	KEGG	2026/12/04	2026-12-05	mmu04142	lysosome	Lysosome
+mmu:11975	11975	Atp6v0a1	mouse	KEGG	2026/12/04	2026-12-05	mmu04142	lysosome	Lysosome
+mmu:11984	11984	Atp6v0c	mouse	KEGG	2026/12/04	2026-12-05	mmu04142	lysosome	Lysosome
+mmu:12091	12091	Glb1	mouse	KEGG	2026/12/04	2026-12-05	mmu04142	lysosome	Lysosome
+mmu:12492	12492	Scarb2	mouse	KEGG	2026/12/04	2026-12-05	mmu04142	lysosome	Lysosome
+mmu:12512	12512	Cd63	mouse	KEGG	2026/12/04	2026-12-05	mmu04142	lysosome	Lysosome
+mmu:12514	12514	Cd68	mouse	KEGG	2026/12/04	2026-12-05	mmu04142	lysosome	Lysosome
+mmu:12751	12751	Tpp1	mouse	KEGG	2026/12/04	2026-12-05	mmu04142	lysosome	Lysosome
+mmu:12752	12752	Cln3	mouse	KEGG	2026/12/04	2026-12-05	mmu04142	lysosome	Lysosome
+mmu:12757	12757	Clta	mouse	KEGG	2026/12/04	2026-12-05	mmu04142	lysosome	Lysosome
+mmu:13030	13030	Ctsb	mouse	KEGG	2026/12/04	2026-12-05	mmu04142	lysosome	Lysosome
+mmu:13032	13032	Ctsc	mouse	KEGG	2026/12/04	2026-12-05	mmu04142	lysosome	Lysosome
+mmu:13033	13033	Ctsd	mouse	KEGG	2026/12/04	2026-12-05	mmu04142	lysosome	Lysosome
+mmu:13034	13034	Ctse	mouse	KEGG	2026/12/04	2026-12-05	mmu04142	lysosome	Lysosome
+mmu:13035	13035	Ctsg	mouse	KEGG	2026/12/04	2026-12-05	mmu04142	lysosome	Lysosome
+mmu:13036	13036	Ctsh	mouse	KEGG	2026/12/04	2026-12-05	mmu04142	lysosome	Lysosome
+mmu:13038	13038	Ctsk	mouse	KEGG	2026/12/04	2026-12-05	mmu04142	lysosome	Lysosome
+mmu:13039	13039	Ctsl	mouse	KEGG	2026/12/04	2026-12-05	mmu04142	lysosome	Lysosome
+mmu:13040	13040	Ctss	mouse	KEGG	2026/12/04	2026-12-05	mmu04142	lysosome	Lysosome
+mmu:13041	13041	Ctsw	mouse	KEGG	2026/12/04	2026-12-05	mmu04142	lysosome	Lysosome
+mmu:13340	13340	Slc29a2	mouse	KEGG	2026/12/04	2026-12-05	mmu04142	lysosome	Lysosome
+mmu:13423	13423	Dnase2a	mouse	KEGG	2026/12/04	2026-12-05	mmu04142	lysosome	Lysosome
+mmu:140494	140494	Atp6v0a4	mouse	KEGG	2026/12/04	2026-12-05	mmu04142	lysosome	Lysosome
+mmu:142980	142980	Tlr3	mouse	KEGG	2026/12/04	2026-12-05	mmu04142	lysosome	Lysosome
+mmu:14387	14387	Gaa	mouse	KEGG	2026/12/04	2026-12-05	mmu04142	lysosome	Lysosome
+mmu:14420	14420	Galc	mouse	KEGG	2026/12/04	2026-12-05	mmu04142	lysosome	Lysosome
+mmu:14466	14466	Gba1	mouse	KEGG	2026/12/04	2026-12-05	mmu04142	lysosome	Lysosome
+mmu:14533	14533	Bloc1s1	mouse	KEGG	2026/12/04	2026-12-05	mmu04142	lysosome	Lysosome
+mmu:14628	14628	Ostm1	mouse	KEGG	2026/12/04	2026-12-05	mmu04142	lysosome	Lysosome
+mmu:14667	14667	Gm2a	mouse	KEGG	2026/12/04	2026-12-05	mmu04142	lysosome	Lysosome
+mmu:15211	15211	Hexa	mouse	KEGG	2026/12/04	2026-12-05	mmu04142	lysosome	Lysosome
+mmu:15212	15212	Hexb	mouse	KEGG	2026/12/04	2026-12-05	mmu04142	lysosome	Lysosome
+mmu:15586	15586	Hyal1	mouse	KEGG	2026/12/04	2026-12-05	mmu04142	lysosome	Lysosome
+mmu:15587	15587	Hyal2	mouse	KEGG	2026/12/04	2026-12-05	mmu04142	lysosome	Lysosome
+mmu:15931	15931	Ids	mouse	KEGG	2026/12/04	2026-12-05	mmu04142	lysosome	Lysosome
+mmu:15932	15932	Idua	mouse	KEGG	2026/12/04	2026-12-05	mmu04142	lysosome	Lysosome
+mmu:16004	16004	Igf2r	mouse	KEGG	2026/12/04	2026-12-05	mmu04142	lysosome	Lysosome
+mmu:16541	16541	Napsa	mouse	KEGG	2026/12/04	2026-12-05	mmu04142	lysosome	Lysosome
+mmu:16783	16783	Lamp1	mouse	KEGG	2026/12/04	2026-12-05	mmu04142	lysosome	Lysosome
+mmu:16784	16784	Lamp2	mouse	KEGG	2026/12/04	2026-12-05	mmu04142	lysosome	Lysosome
+mmu:16792	16792	Laptm5	mouse	KEGG	2026/12/04	2026-12-05	mmu04142	lysosome	Lysosome
+mmu:16889	16889	Lipa	mouse	KEGG	2026/12/04	2026-12-05	mmu04142	lysosome	Lysosome
+mmu:170743	170743	Tlr7	mouse	KEGG	2026/12/04	2026-12-05	mmu04142	lysosome	Lysosome
+mmu:170744	170744	Tlr8	mouse	KEGG	2026/12/04	2026-12-05	mmu04142	lysosome	Lysosome
+mmu:17113	17113	M6pr	mouse	KEGG	2026/12/04	2026-12-05	mmu04142	lysosome	Lysosome
+mmu:171166	171166	Mcoln3	mouse	KEGG	2026/12/04	2026-12-05	mmu04142	lysosome	Lysosome
+mmu:17159	17159	Man2b1	mouse	KEGG	2026/12/04	2026-12-05	mmu04142	lysosome	Lysosome
+mmu:17342	17342	Mitf	mouse	KEGG	2026/12/04	2026-12-05	mmu04142	lysosome	Lysosome
+mmu:17775	17775	Laptm4a	mouse	KEGG	2026/12/04	2026-12-05	mmu04142	lysosome	Lysosome
+mmu:17828	17828	Bloc1s5	mouse	KEGG	2026/12/04	2026-12-05	mmu04142	lysosome	Lysosome
+mmu:17939	17939	Naga	mouse	KEGG	2026/12/04	2026-12-05	mmu04142	lysosome	Lysosome
+mmu:18010	18010	Neu1	mouse	KEGG	2026/12/04	2026-12-05	mmu04142	lysosome	Lysosome
+mmu:18145	18145	Npc1	mouse	KEGG	2026/12/04	2026-12-05	mmu04142	lysosome	Lysosome
+mmu:18173	18173	Slc11a1	mouse	KEGG	2026/12/04	2026-12-05	mmu04142	lysosome	Lysosome
+mmu:18174	18174	Slc11a2	mouse	KEGG	2026/12/04	2026-12-05	mmu04142	lysosome	Lysosome
+mmu:18457	18457	Bloc1s6	mouse	KEGG	2026/12/04	2026-12-05	mmu04142	lysosome	Lysosome
+mmu:18711	18711	Pikfyve	mouse	KEGG	2026/12/04	2026-12-05	mmu04142	lysosome	Lysosome
+mmu:19025	19025	Ctsa	mouse	KEGG	2026/12/04	2026-12-05	mmu04142	lysosome	Lysosome
+mmu:19063	19063	Ppt1	mouse	KEGG	2026/12/04	2026-12-05	mmu04142	lysosome	Lysosome
+mmu:19141	19141	Lgmn	mouse	KEGG	2026/12/04	2026-12-05	mmu04142	lysosome	Lysosome
+mmu:19156	19156	Psap	mouse	KEGG	2026/12/04	2026-12-05	mmu04142	lysosome	Lysosome
+mmu:192654	192654	Pla2g15	mouse	KEGG	2026/12/04	2026-12-05	mmu04142	lysosome	Lysosome
+mmu:19349	19349	Rab7	mouse	KEGG	2026/12/04	2026-12-05	mmu04142	lysosome	Lysosome
+mmu:20597	20597	Smpd1	mouse	KEGG	2026/12/04	2026-12-05	mmu04142	lysosome	Lysosome
+mmu:20615	20615	Snapin	mouse	KEGG	2026/12/04	2026-12-05	mmu04142	lysosome	Lysosome
+mmu:20661	20661	Sort1	mouse	KEGG	2026/12/04	2026-12-05	mmu04142	lysosome	Lysosome
+mmu:20690	20690	Spam1	mouse	KEGG	2026/12/04	2026-12-05	mmu04142	lysosome	Lysosome
+mmu:209446	209446	Tfe3	mouse	KEGG	2026/12/04	2026-12-05	mmu04142	lysosome	Lysosome
+mmu:20955	20955	Vamp7	mouse	KEGG	2026/12/04	2026-12-05	mmu04142	lysosome	Lysosome
+mmu:211286	211286	Cln5	mouse	KEGG	2026/12/04	2026-12-05	mmu04142	lysosome	Lysosome
+mmu:211329	211329	Ncoa7	mouse	KEGG	2026/12/04	2026-12-05	mmu04142	lysosome	Lysosome
+mmu:211978	211978	Zfyve26	mouse	KEGG	2026/12/04	2026-12-05	mmu04142	lysosome	Lysosome
+mmu:21425	21425	Tfeb	mouse	KEGG	2026/12/04	2026-12-05	mmu04142	lysosome	Lysosome
+mmu:214505	214505	Gnptg	mouse	KEGG	2026/12/04	2026-12-05	mmu04142	lysosome	Lysosome
+mmu:214585	214585	Spg11	mouse	KEGG	2026/12/04	2026-12-05	mmu04142	lysosome	Lysosome
+mmu:215332	215332	Slc36a3	mouse	KEGG	2026/12/04	2026-12-05	mmu04142	lysosome	Lysosome
+mmu:215335	215335	Slc36a1	mouse	KEGG	2026/12/04	2026-12-05	mmu04142	lysosome	Lysosome
+mmu:217265	217265	Abca5	mouse	KEGG	2026/12/04	2026-12-05	mmu04142	lysosome	Lysosome
+mmu:218035	218035	Vps41	mouse	KEGG	2026/12/04	2026-12-05	mmu04142	lysosome	Lysosome
+mmu:21871	21871	Atp6v0a2	mouse	KEGG	2026/12/04	2026-12-05	mmu04142	lysosome	Lysosome
+mmu:22320	22320	Vamp8	mouse	KEGG	2026/12/04	2026-12-05	mmu04142	lysosome	Lysosome
+mmu:227659	227659	Slc2a6	mouse	KEGG	2026/12/04	2026-12-05	mmu04142	lysosome	Lysosome
+mmu:228545	228545	Vps18	mouse	KEGG	2026/12/04	2026-12-05	mmu04142	lysosome	Lysosome
+mmu:228983	228983	Osbpl2	mouse	KEGG	2026/12/04	2026-12-05	mmu04142	lysosome	Lysosome
+mmu:229445	229445	Ctso	mouse	KEGG	2026/12/04	2026-12-05	mmu04142	lysosome	Lysosome
+mmu:231855	231855	Ap5z1	mouse	KEGG	2026/12/04	2026-12-05	mmu04142	lysosome	Lysosome
+mmu:232910	232910	Ap2s1	mouse	KEGG	2026/12/04	2026-12-05	mmu04142	lysosome	Lysosome
+mmu:232946	232946	Bloc1s3	mouse	KEGG	2026/12/04	2026-12-05	mmu04142	lysosome	Lysosome
+mmu:233979	233979	Tpcn2	mouse	KEGG	2026/12/04	2026-12-05	mmu04142	lysosome	Lysosome
+mmu:234967	234967	Slc36a4	mouse	KEGG	2026/12/04	2026-12-05	mmu04142	lysosome	Lysosome
+mmu:235380	235380	Dmxl2	mouse	KEGG	2026/12/04	2026-12-05	mmu04142	lysosome	Lysosome
+mmu:235504	235504	Slc17a5	mouse	KEGG	2026/12/04	2026-12-05	mmu04142	lysosome	Lysosome
+mmu:239739	239739	Lamp3	mouse	KEGG	2026/12/04	2026-12-05	mmu04142	lysosome	Lysosome
+mmu:240283	240283	Dmxl1	mouse	KEGG	2026/12/04	2026-12-05	mmu04142	lysosome	Lysosome
+mmu:242341	242341	Atp6v0d2	mouse	KEGG	2026/12/04	2026-12-05	mmu04142	lysosome	Lysosome
+mmu:245670	245670	Rragb	mouse	KEGG	2026/12/04	2026-12-05	mmu04142	lysosome	Lysosome
+mmu:246049	246049	Slc36a2	mouse	KEGG	2026/12/04	2026-12-05	mmu04142	lysosome	Lysosome
+mmu:252903	252903	Ap1s3	mouse	KEGG	2026/12/04	2026-12-05	mmu04142	lysosome	Lysosome
+mmu:252972	252972	Tpcn1	mouse	KEGG	2026/12/04	2026-12-05	mmu04142	lysosome	Lysosome
+mmu:260302	260302	Gga3	mouse	KEGG	2026/12/04	2026-12-05	mmu04142	lysosome	Lysosome
+mmu:26373	26373	Clcn7	mouse	KEGG	2026/12/04	2026-12-05	mmu04142	lysosome	Lysosome
+mmu:268706	268706	Slc38a9	mouse	KEGG	2026/12/04	2026-12-05	mmu04142	lysosome	Lysosome
+mmu:26889	26889	Cln8	mouse	KEGG	2026/12/04	2026-12-05	mmu04142	lysosome	Lysosome
+mmu:26898	26898	Ctsj	mouse	KEGG	2026/12/04	2026-12-05	mmu04142	lysosome	Lysosome
+mmu:269338	269338	Vps39	mouse	KEGG	2026/12/04	2026-12-05	mmu04142	lysosome	Lysosome
+mmu:27029	27029	Sgsh	mouse	KEGG	2026/12/04	2026-12-05	mmu04142	lysosome	Lysosome
+mmu:27060	27060	Tcirg1	mouse	KEGG	2026/12/04	2026-12-05	mmu04142	lysosome	Lysosome
+mmu:271564	271564	Vps13a	mouse	KEGG	2026/12/04	2026-12-05	mmu04142	lysosome	Lysosome
+mmu:27419	27419	Naglu	mouse	KEGG	2026/12/04	2026-12-05	mmu04142	lysosome	Lysosome
+mmu:27426	27426	Nagpa	mouse	KEGG	2026/12/04	2026-12-05	mmu04142	lysosome	Lysosome
+mmu:30930	30930	Vps26a	mouse	KEGG	2026/12/04	2026-12-05	mmu04142	lysosome	Lysosome
+mmu:320351	320351	Lyset	mouse	KEGG	2026/12/04	2026-12-05	mmu04142	lysosome	Lysosome
+mmu:320528	320528	Vps13c	mouse	KEGG	2026/12/04	2026-12-05	mmu04142	lysosome	Lysosome
+mmu:338375	338375	Atp6v1g3	mouse	KEGG	2026/12/04	2026-12-05	mmu04142	lysosome	Lysosome
+mmu:353047	353047	Plekhm1	mouse	KEGG	2026/12/04	2026-12-05	mmu04142	lysosome	Lysosome
+mmu:381201	381201	Ap5b1	mouse	KEGG	2026/12/04	2026-12-05	mmu04142	lysosome	Lysosome
+mmu:432486	432486	Gnptab	mouse	KEGG	2026/12/04	2026-12-05	mmu04142	lysosome	Lysosome
+mmu:50917	50917	Galns	mouse	KEGG	2026/12/04	2026-12-05	mmu04142	lysosome	Lysosome
+mmu:52120	52120	Hgsnat	mouse	KEGG	2026/12/04	2026-12-05	mmu04142	lysosome	Lysosome
+mmu:52187	52187	Rragd	mouse	KEGG	2026/12/04	2026-12-05	mmu04142	lysosome	Lysosome
+mmu:53599	53599	Cd164	mouse	KEGG	2026/12/04	2026-12-05	mmu04142	lysosome	Lysosome
+mmu:54170	54170	Rragc	mouse	KEGG	2026/12/04	2026-12-05	mmu04142	lysosome	Lysosome
+mmu:54397	54397	Ppt2	mouse	KEGG	2026/12/04	2026-12-05	mmu04142	lysosome	Lysosome
+mmu:54411	54411	Atp6ap1	mouse	KEGG	2026/12/04	2026-12-05	mmu04142	lysosome	Lysosome
+mmu:55946	55946	Ap3m1	mouse	KEGG	2026/12/04	2026-12-05	mmu04142	lysosome	Lysosome
+mmu:56325	56325	Abcb9	mouse	KEGG	2026/12/04	2026-12-05	mmu04142	lysosome	Lysosome
+mmu:56433	56433	Vps29	mouse	KEGG	2026/12/04	2026-12-05	mmu04142	lysosome	Lysosome
+mmu:56464	56464	Ctsf	mouse	KEGG	2026/12/04	2026-12-05	mmu04142	lysosome	Lysosome
+mmu:56629	56629	Dnase2b	mouse	KEGG	2026/12/04	2026-12-05	mmu04142	lysosome	Lysosome
+mmu:56692	56692	Lamtor3	mouse	KEGG	2026/12/04	2026-12-05	mmu04142	lysosome	Lysosome
+mmu:56716	56716	Mlst8	mouse	KEGG	2026/12/04	2026-12-05	mmu04142	lysosome	Lysosome
+mmu:56717	56717	Mtor	mouse	KEGG	2026/12/04	2026-12-05	mmu04142	lysosome	Lysosome
+mmu:56722	56722	Litaf	mouse	KEGG	2026/12/04	2026-12-05	mmu04142	lysosome	Lysosome
+mmu:58911	58911	Sumf1	mouse	KEGG	2026/12/04	2026-12-05	mmu04142	lysosome	Lysosome
+mmu:638532	638532	Gm7241	mouse	KEGG	2026/12/04	2026-12-05	mmu04142	lysosome	Lysosome
+mmu:63959	63959	Slc29a1	mouse	KEGG	2026/12/04	2026-12-05	mmu04142	lysosome	Lysosome
+mmu:64138	64138	Ctsz	mouse	KEGG	2026/12/04	2026-12-05	mmu04142	lysosome	Lysosome
+mmu:64139	64139	Ctsm	mouse	KEGG	2026/12/04	2026-12-05	mmu04142	lysosome	Lysosome
+mmu:64291	64291	Osbpl1a	mouse	KEGG	2026/12/04	2026-12-05	mmu04142	lysosome	Lysosome
+mmu:64933	64933	Ap3m2	mouse	KEGG	2026/12/04	2026-12-05	mmu04142	lysosome	Lysosome
+mmu:65114	65114	Vps35	mouse	KEGG	2026/12/04	2026-12-05	mmu04142	lysosome	Lysosome
+mmu:65221	65221	Slc15a3	mouse	KEGG	2026/12/04	2026-12-05	mmu04142	lysosome	Lysosome
+mmu:66049	66049	Rogdi	mouse	KEGG	2026/12/04	2026-12-05	mmu04142	lysosome	Lysosome
+mmu:66096	66096	Lamtor4	mouse	KEGG	2026/12/04	2026-12-05	mmu04142	lysosome	Lysosome
+mmu:66144	66144	Atp6v1f	mouse	KEGG	2026/12/04	2026-12-05	mmu04142	lysosome	Lysosome
+mmu:66237	66237	Atp6v1g2	mouse	KEGG	2026/12/04	2026-12-05	mmu04142	lysosome	Lysosome
+mmu:66290	66290	Atp6v1g1	mouse	KEGG	2026/12/04	2026-12-05	mmu04142	lysosome	Lysosome
+mmu:66335	66335	Atp6v1c1	mouse	KEGG	2026/12/04	2026-12-05	mmu04142	lysosome	Lysosome
+mmu:66439	66439	Borcs7	mouse	KEGG	2026/12/04	2026-12-05	mmu04142	lysosome	Lysosome
+mmu:66508	66508	Lamtor1	mouse	KEGG	2026/12/04	2026-12-05	mmu04142	lysosome	Lysosome
+mmu:66848	66848	Fuca2	mouse	KEGG	2026/12/04	2026-12-05	mmu04142	lysosome	Lysosome
+mmu:67166	67166	Arl8b	mouse	KEGG	2026/12/04	2026-12-05	mmu04142	lysosome	Lysosome
+mmu:67300	67300	Cltc	mouse	KEGG	2026/12/04	2026-12-05	mmu04142	lysosome	Lysosome
+mmu:67464	67464	Entpd4	mouse	KEGG	2026/12/04	2026-12-05	mmu04142	lysosome	Lysosome
+mmu:67474	67474	Snap29	mouse	KEGG	2026/12/04	2026-12-05	mmu04142	lysosome	Lysosome
+mmu:67489	67489	Ap4b1	mouse	KEGG	2026/12/04	2026-12-05	mmu04142	lysosome	Lysosome
+mmu:67605	67605	Akt1s1	mouse	KEGG	2026/12/04	2026-12-05	mmu04142	lysosome	Lysosome
+mmu:67727	67727	Stx17	mouse	KEGG	2026/12/04	2026-12-05	mmu04142	lysosome	Lysosome
+mmu:67774	67774	Borcs5	mouse	KEGG	2026/12/04	2026-12-05	mmu04142	lysosome	Lysosome
+mmu:67963	67963	Npc2	mouse	KEGG	2026/12/04	2026-12-05	mmu04142	lysosome	Lysosome
+mmu:68279	68279	Mcoln2	mouse	KEGG	2026/12/04	2026-12-05	mmu04142	lysosome	Lysosome
+mmu:68441	68441	Rraga	mouse	KEGG	2026/12/04	2026-12-05	mmu04142	lysosome	Lysosome
+mmu:68526	68526	Gpr155	mouse	KEGG	2026/12/04	2026-12-05	mmu04142	lysosome	Lysosome
+mmu:68576	68576	Lamtor5	mouse	KEGG	2026/12/04	2026-12-05	mmu04142	lysosome	Lysosome
+mmu:68724	68724	Arl8a	mouse	KEGG	2026/12/04	2026-12-05	mmu04142	lysosome	Lysosome
+mmu:68775	68775	Atp6v1c2	mouse	KEGG	2026/12/04	2026-12-05	mmu04142	lysosome	Lysosome
+mmu:69091	69091	Vps26b	mouse	KEGG	2026/12/04	2026-12-05	mmu04142	lysosome	Lysosome
+mmu:69596	69596	Ap5s1	mouse	KEGG	2026/12/04	2026-12-05	mmu04142	lysosome	Lysosome
+mmu:71240	71240	Osbpl7	mouse	KEGG	2026/12/04	2026-12-05	mmu04142	lysosome	Lysosome
+mmu:71279	71279	Slc29a3	mouse	KEGG	2026/12/04	2026-12-05	mmu04142	lysosome	Lysosome
+mmu:71665	71665	Fuca1	mouse	KEGG	2026/12/04	2026-12-05	mmu04142	lysosome	Lysosome
+mmu:71718	71718	Telo2	mouse	KEGG	2026/12/04	2026-12-05	mmu04142	lysosome	Lysosome
+mmu:71720	71720	Osbpl3	mouse	KEGG	2026/12/04	2026-12-05	mmu04142	lysosome	Lysosome
+mmu:71732	71732	Vps11	mouse	KEGG	2026/12/04	2026-12-05	mmu04142	lysosome	Lysosome
+mmu:71770	71770	Ap2b1	mouse	KEGG	2026/12/04	2026-12-05	mmu04142	lysosome	Lysosome
+mmu:71923	71923	Borcs6	mouse	KEGG	2026/12/04	2026-12-05	mmu04142	lysosome	Lysosome
+mmu:72175	72175	Mfsd8	mouse	KEGG	2026/12/04	2026-12-05	mmu04142	lysosome	Lysosome
+mmu:72368	72368	Borcs8	mouse	KEGG	2026/12/04	2026-12-05	mmu04142	lysosome	Lysosome
+mmu:72392	72392	Tmem175	mouse	KEGG	2026/12/04	2026-12-05	mmu04142	lysosome	Lysosome
+mmu:73689	73689	Bloc1s2	mouse	KEGG	2026/12/04	2026-12-05	mmu04142	lysosome	Lysosome
+mmu:73834	73834	Atp6v1d	mouse	KEGG	2026/12/04	2026-12-05	mmu04142	lysosome	Lysosome
+mmu:74008	74008	Arsg	mouse	KEGG	2026/12/04	2026-12-05	mmu04142	lysosome	Lysosome
+mmu:74105	74105	Gga2	mouse	KEGG	2026/12/04	2026-12-05	mmu04142	lysosome	Lysosome
+mmu:74245	74245	Ctbs	mouse	KEGG	2026/12/04	2026-12-05	mmu04142	lysosome	Lysosome
+mmu:74325	74325	Cltb	mouse	KEGG	2026/12/04	2026-12-05	mmu04142	lysosome	Lysosome
+mmu:74347	74347	Meak7	mouse	KEGG	2026/12/04	2026-12-05	mmu04142	lysosome	Lysosome
+mmu:74370	74370	Rptor	mouse	KEGG	2026/12/04	2026-12-05	mmu04142	lysosome	Lysosome
+mmu:74385	74385	Ap5m1	mouse	KEGG	2026/12/04	2026-12-05	mmu04142	lysosome	Lysosome
+mmu:74409	74409	Hyal6	mouse	KEGG	2026/12/04	2026-12-05	mmu04142	lysosome	Lysosome
+mmu:74468	74468	Hyal5	mouse	KEGG	2026/12/04	2026-12-05	mmu04142	lysosome	Lysosome
+mmu:74915	74915	Atp6v1e2	mouse	KEGG	2026/12/04	2026-12-05	mmu04142	lysosome	Lysosome
+mmu:75425	75425	Tti1	mouse	KEGG	2026/12/04	2026-12-05	mmu04142	lysosome	Lysosome
+mmu:75612	75612	Gns	mouse	KEGG	2026/12/04	2026-12-05	mmu04142	lysosome	Lysosome
+mmu:75620	75620	Kxd1	mouse	KEGG	2026/12/04	2026-12-05	mmu04142	lysosome	Lysosome
+mmu:76161	76161	Lamp5	mouse	KEGG	2026/12/04	2026-12-05	mmu04142	lysosome	Lysosome
+mmu:76252	76252	Atp6v0e2	mouse	KEGG	2026/12/04	2026-12-05	mmu04142	lysosome	Lysosome
+mmu:76303	76303	Osbp	mouse	KEGG	2026/12/04	2026-12-05	mmu04142	lysosome	Lysosome
+mmu:76524	76524	Cln6	mouse	KEGG	2026/12/04	2026-12-05	mmu04142	lysosome	Lysosome
+mmu:76943	76943	Psapl1	mouse	KEGG	2026/12/04	2026-12-05	mmu04142	lysosome	Lysosome
+mmu:77042	77042	Hyal4	mouse	KEGG	2026/12/04	2026-12-05	mmu04142	lysosome	Lysosome
+mmu:77573	77573	Vps33a	mouse	KEGG	2026/12/04	2026-12-05	mmu04142	lysosome	Lysosome
+mmu:79196	79196	Osbpl5	mouse	KEGG	2026/12/04	2026-12-05	mmu04142	lysosome	Lysosome
+mmu:80743	80743	Vps16	mouse	KEGG	2026/12/04	2026-12-05	mmu04142	lysosome	Lysosome
+mmu:81897	81897	Tlr9	mouse	KEGG	2026/12/04	2026-12-05	mmu04142	lysosome	Lysosome
+mmu:83409	83409	Lamtor2	mouse	KEGG	2026/12/04	2026-12-05	mmu04142	lysosome	Lysosome
+mmu:83429	83429	Ctns	mouse	KEGG	2026/12/04	2026-12-05	mmu04142	lysosome	Lysosome
+mmu:94178	94178	Mcoln1	mouse	KEGG	2026/12/04	2026-12-05	mmu04142	lysosome	Lysosome
+mmu:94245	94245	Dtnbp1	mouse	KEGG	2026/12/04	2026-12-05	mmu04142	lysosome	Lysosome
+mmu:97998	97998	Deptor	mouse	KEGG	2026/12/04	2026-12-05	mmu04142	lysosome	Lysosome
+mmu:99031	99031	Osbpl6	mouse	KEGG	2026/12/04	2026-12-05	mmu04142	lysosome	Lysosome
+rno:114105	114105	Cxcl2	rat	KEGG	2026/12/04	2026-12-05	rno04668	inflammation	TNF signaling pathway
+rno:114111	114111	Vegfc	rat	KEGG	2026/12/04	2026-12-05	rno04668	inflammation	TNF signaling pathway
+rno:114114	114114	Dnm1l	rat	KEGG	2026/12/04	2026-12-05	rno04668	inflammation	TNF signaling pathway
+rno:114495	114495	Map2k6	rat	KEGG	2026/12/04	2026-12-05	rno04668	inflammation	TNF signaling pathway
+rno:116554	116554	Mapk8	rat	KEGG	2026/12/04	2026-12-05	rno04668	inflammation	TNF signaling pathway
+rno:116590	116590	Mapk1	rat	KEGG	2026/12/04	2026-12-05	rno04668	inflammation	TNF signaling pathway
+rno:116596	116596	Map3k8	rat	KEGG	2026/12/04	2026-12-05	rno04668	inflammation	TNF signaling pathway
+rno:116630	116630	Csf2	rat	KEGG	2026/12/04	2026-12-05	rno04668	inflammation	TNF signaling pathway
+rno:117279	117279	Cflar	rat	KEGG	2026/12/04	2026-12-05	rno04668	inflammation	TNF signaling pathway
+rno:134484121	134484121	LOC134484121	rat	KEGG	2026/12/04	2026-12-05	rno04668	inflammation	TNF signaling pathway
+rno:156767	156767	Tnfrsf1b	rat	KEGG	2026/12/04	2026-12-05	rno04668	inflammation	TNF signaling pathway
+rno:170851	170851	Map2k1	rat	KEGG	2026/12/04	2026-12-05	rno04668	inflammation	TNF signaling pathway
+rno:170911	170911	Pik3ca	rat	KEGG	2026/12/04	2026-12-05	rno04668	inflammation	TNF signaling pathway
+rno:171045	171045	Mmp3	rat	KEGG	2026/12/04	2026-12-05	rno04668	inflammation	TNF signaling pathway
+rno:171551	171551	Cxcl3	rat	KEGG	2026/12/04	2026-12-05	rno04668	inflammation	TNF signaling pathway
+rno:192126	192126	Dab2ip	rat	KEGG	2026/12/04	2026-12-05	rno04668	inflammation	TNF signaling pathway
+rno:24185	24185	Akt1	rat	KEGG	2026/12/04	2026-12-05	rno04668	inflammation	TNF signaling pathway
+rno:24253	24253	Cebpb	rat	KEGG	2026/12/04	2026-12-05	rno04668	inflammation	TNF signaling pathway
+rno:24323	24323	Edn1	rat	KEGG	2026/12/04	2026-12-05	rno04668	inflammation	TNF signaling pathway
+rno:24481	24481	Ifnb1	rat	KEGG	2026/12/04	2026-12-05	rno04668	inflammation	TNF signaling pathway
+rno:24494	24494	Il1b	rat	KEGG	2026/12/04	2026-12-05	rno04668	inflammation	TNF signaling pathway
+rno:24498	24498	Il6	rat	KEGG	2026/12/04	2026-12-05	rno04668	inflammation	TNF signaling pathway
+rno:24508	24508	Irf1	rat	KEGG	2026/12/04	2026-12-05	rno04668	inflammation	TNF signaling pathway
+rno:24516	24516	Jun	rat	KEGG	2026/12/04	2026-12-05	rno04668	inflammation	TNF signaling pathway
+rno:24517	24517	Junb	rat	KEGG	2026/12/04	2026-12-05	rno04668	inflammation	TNF signaling pathway
+rno:245920	245920	Cxcl10	rat	KEGG	2026/12/04	2026-12-05	rno04668	inflammation	TNF signaling pathway
+rno:246097	246097	Fas	rat	KEGG	2026/12/04	2026-12-05	rno04668	inflammation	TNF signaling pathway
+rno:246208	246208	Ifi47	rat	KEGG	2026/12/04	2026-12-05	rno04668	inflammation	TNF signaling pathway
+rno:246240	246240	Ripk3	rat	KEGG	2026/12/04	2026-12-05	rno04668	inflammation	TNF signaling pathway
+rno:246756	246756	Tradd	rat	KEGG	2026/12/04	2026-12-05	rno04668	inflammation	TNF signaling pathway
+rno:24770	24770	Ccl2	rat	KEGG	2026/12/04	2026-12-05	rno04668	inflammation	TNF signaling pathway
+rno:24835	24835	Tnf	rat	KEGG	2026/12/04	2026-12-05	rno04668	inflammation	TNF signaling pathway
+rno:25008	25008	Lta	rat	KEGG	2026/12/04	2026-12-05	rno04668	inflammation	TNF signaling pathway
+rno:25233	25233	Akt2	rat	KEGG	2026/12/04	2026-12-05	rno04668	inflammation	TNF signaling pathway
+rno:25272	25272	Mapk10	rat	KEGG	2026/12/04	2026-12-05	rno04668	inflammation	TNF signaling pathway
+rno:25361	25361	Vcam1	rat	KEGG	2026/12/04	2026-12-05	rno04668	inflammation	TNF signaling pathway
+rno:25402	25402	Casp3	rat	KEGG	2026/12/04	2026-12-05	rno04668	inflammation	TNF signaling pathway
+rno:25464	25464	Icam1	rat	KEGG	2026/12/04	2026-12-05	rno04668	inflammation	TNF signaling pathway
+rno:25493	25493	Nfkbia	rat	KEGG	2026/12/04	2026-12-05	rno04668	inflammation	TNF signaling pathway
+rno:25513	25513	Pik3r1	rat	KEGG	2026/12/04	2026-12-05	rno04668	inflammation	TNF signaling pathway
+rno:25544	25544	Sele	rat	KEGG	2026/12/04	2026-12-05	rno04668	inflammation	TNF signaling pathway
+rno:25625	25625	Tnfrsf1a	rat	KEGG	2026/12/04	2026-12-05	rno04668	inflammation	TNF signaling pathway
+rno:25670	25670	Il15	rat	KEGG	2026/12/04	2026-12-05	rno04668	inflammation	TNF signaling pathway
+rno:266610	266610	Fadd	rat	KEGG	2026/12/04	2026-12-05	rno04668	inflammation	TNF signaling pathway
+rno:287398	287398	Map2k4	rat	KEGG	2026/12/04	2026-12-05	rno04668	inflammation	TNF signaling pathway
+rno:287562	287562	Ccl12	rat	KEGG	2026/12/04	2026-12-05	rno04668	inflammation	TNF signaling pathway
+rno:288731	288731	Pgam5	rat	KEGG	2026/12/04	2026-12-05	rno04668	inflammation	TNF signaling pathway
+rno:29146	29146	Jag1	rat	KEGG	2026/12/04	2026-12-05	rno04668	inflammation	TNF signaling pathway
+rno:291912	291912	Nod2	rat	KEGG	2026/12/04	2026-12-05	rno04668	inflammation	TNF signaling pathway
+rno:29414	29414	Akt3	rat	KEGG	2026/12/04	2026-12-05	rno04668	inflammation	TNF signaling pathway
+rno:29513	29513	Mapk13	rat	KEGG	2026/12/04	2026-12-05	rno04668	inflammation	TNF signaling pathway
+rno:29527	29527	Ptgs2	rat	KEGG	2026/12/04	2026-12-05	rno04668	inflammation	TNF signaling pathway
+rno:29538	29538	Ccl20	rat	KEGG	2026/12/04	2026-12-05	rno04668	inflammation	TNF signaling pathway
+rno:29741	29741	Pik3r2	rat	KEGG	2026/12/04	2026-12-05	rno04668	inflammation	TNF signaling pathway
+rno:298400	298400	Creb3	rat	KEGG	2026/12/04	2026-12-05	rno04668	inflammation	TNF signaling pathway
+rno:301365	301365	Il18r1	rat	KEGG	2026/12/04	2026-12-05	rno04668	inflammation	TNF signaling pathway
+rno:303008	303008	Rhbdf1	rat	KEGG	2026/12/04	2026-12-05	rno04668	inflammation	TNF signaling pathway
+rno:303200	303200	Map2k3	rat	KEGG	2026/12/04	2026-12-05	rno04668	inflammation	TNF signaling pathway
+rno:303690	303690	Rhbdf2	rat	KEGG	2026/12/04	2026-12-05	rno04668	inflammation	TNF signaling pathway
+rno:306886	306886	Ripk1	rat	KEGG	2026/12/04	2026-12-05	rno04668	inflammation	TNF signaling pathway
+rno:308267	308267	Tab2	rat	KEGG	2026/12/04	2026-12-05	rno04668	inflammation	TNF signaling pathway
+rno:309165	309165	Rela	rat	KEGG	2026/12/04	2026-12-05	rno04668	inflammation	TNF signaling pathway
+rno:309172	309172	Frmd8	rat	KEGG	2026/12/04	2026-12-05	rno04668	inflammation	TNF signaling pathway
+rno:309295	309295	Ikbkg	rat	KEGG	2026/12/04	2026-12-05	rno04668	inflammation	TNF signaling pathway
+rno:309361	309361	Chuk	rat	KEGG	2026/12/04	2026-12-05	rno04668	inflammation	TNF signaling pathway
+rno:310616	310616	Creb3l4	rat	KEGG	2026/12/04	2026-12-05	rno04668	inflammation	TNF signaling pathway
+rno:311567	311567	Itch	rat	KEGG	2026/12/04	2026-12-05	rno04668	inflammation	TNF signaling pathway
+rno:311786	311786	Traf2	rat	KEGG	2026/12/04	2026-12-05	rno04668	inflammation	TNF signaling pathway
+rno:312937	312937	Cyld	rat	KEGG	2026/12/04	2026-12-05	rno04668	inflammation	TNF signaling pathway
+rno:313121	313121	Map3k7	rat	KEGG	2026/12/04	2026-12-05	rno04668	inflammation	TNF signaling pathway
+rno:314322	314322	Fos	rat	KEGG	2026/12/04	2026-12-05	rno04668	inflammation	TNF signaling pathway
+rno:314384	314384	Rps6ka5	rat	KEGG	2026/12/04	2026-12-05	rno04668	inflammation	TNF signaling pathway
+rno:314638	314638	Creb3l3	rat	KEGG	2026/12/04	2026-12-05	rno04668	inflammation	TNF signaling pathway
+rno:315139	315139	Tab1	rat	KEGG	2026/12/04	2026-12-05	rno04668	inflammation	TNF signaling pathway
+rno:317546	317546	Tab3	rat	KEGG	2026/12/04	2026-12-05	rno04668	inflammation	TNF signaling pathway
+rno:360457	360457	Vegfd	rat	KEGG	2026/12/04	2026-12-05	rno04668	inflammation	TNF signaling pathway
+rno:360640	360640	Map3k14	rat	KEGG	2026/12/04	2026-12-05	rno04668	inflammation	TNF signaling pathway
+rno:361167	361167	Bag4	rat	KEGG	2026/12/04	2026-12-05	rno04668	inflammation	TNF signaling pathway
+rno:361715	361715	Rps6ka4	rat	KEGG	2026/12/04	2026-12-05	rno04668	inflammation	TNF signaling pathway
+rno:362165	362165	Creb3l1	rat	KEGG	2026/12/04	2026-12-05	rno04668	inflammation	TNF signaling pathway
+rno:362339	362339	Creb3l2	rat	KEGG	2026/12/04	2026-12-05	rno04668	inflammation	TNF signaling pathway
+rno:362788	362788	Traf3	rat	KEGG	2026/12/04	2026-12-05	rno04668	inflammation	TNF signaling pathway
+rno:363855	363855	Map2k7	rat	KEGG	2026/12/04	2026-12-05	rno04668	inflammation	TNF signaling pathway
+rno:365057	365057	Map3k5	rat	KEGG	2026/12/04	2026-12-05	rno04668	inflammation	TNF signaling pathway
+rno:366508	366508	Pik3cd	rat	KEGG	2026/12/04	2026-12-05	rno04668	inflammation	TNF signaling pathway
+rno:406169	406169	Atf6b	rat	KEGG	2026/12/04	2026-12-05	rno04668	inflammation	TNF signaling pathway
+rno:500131	500131	Creb5	rat	KEGG	2026/12/04	2026-12-05	rno04668	inflammation	TNF signaling pathway
+rno:50658	50658	Mapk9	rat	KEGG	2026/12/04	2026-12-05	rno04668	inflammation	TNF signaling pathway
+rno:50689	50689	Mapk3	rat	KEGG	2026/12/04	2026-12-05	rno04668	inflammation	TNF signaling pathway
+rno:57027	57027	Adam17	rat	KEGG	2026/12/04	2026-12-05	rno04668	inflammation	TNF signaling pathway
+rno:60352	60352	Mapk12	rat	KEGG	2026/12/04	2026-12-05	rno04668	inflammation	TNF signaling pathway
+rno:60371	60371	Birc2	rat	KEGG	2026/12/04	2026-12-05	rno04668	inflammation	TNF signaling pathway
+rno:60584	60584	Lif	rat	KEGG	2026/12/04	2026-12-05	rno04668	inflammation	TNF signaling pathway
+rno:60664	60664	Pik3r3	rat	KEGG	2026/12/04	2026-12-05	rno04668	inflammation	TNF signaling pathway
+rno:60665	60665	Cxcl6	rat	KEGG	2026/12/04	2026-12-05	rno04668	inflammation	TNF signaling pathway
+rno:63879	63879	Xiap	rat	KEGG	2026/12/04	2026-12-05	rno04668	inflammation	TNF signaling pathway
+rno:64026	64026	Casp7	rat	KEGG	2026/12/04	2026-12-05	rno04668	inflammation	TNF signaling pathway
+rno:64044	64044	Casp8	rat	KEGG	2026/12/04	2026-12-05	rno04668	inflammation	TNF signaling pathway
+rno:680611	680611	Bcl3	rat	KEGG	2026/12/04	2026-12-05	rno04668	inflammation	TNF signaling pathway
+rno:683206	683206	Tnfaip3	rat	KEGG	2026/12/04	2026-12-05	rno04668	inflammation	TNF signaling pathway
+rno:684173	684173	Traf5	rat	KEGG	2026/12/04	2026-12-05	rno04668	inflammation	TNF signaling pathway
+rno:687813	687813	Traf1	rat	KEGG	2026/12/04	2026-12-05	rno04668	inflammation	TNF signaling pathway
+rno:689314	689314	Mapk11	rat	KEGG	2026/12/04	2026-12-05	rno04668	inflammation	TNF signaling pathway
+rno:690743	690743	Mlkl	rat	KEGG	2026/12/04	2026-12-05	rno04668	inflammation	TNF signaling pathway
+rno:78965	78965	Csf1	rat	KEGG	2026/12/04	2026-12-05	rno04668	inflammation	TNF signaling pathway
+rno:78971	78971	Birc3	rat	KEGG	2026/12/04	2026-12-05	rno04668	inflammation	TNF signaling pathway
+rno:79255	79255	Atf4	rat	KEGG	2026/12/04	2026-12-05	rno04668	inflammation	TNF signaling pathway
+rno:81503	81503	Cxcl1	rat	KEGG	2026/12/04	2026-12-05	rno04668	inflammation	TNF signaling pathway
+rno:81646	81646	Creb1	rat	KEGG	2026/12/04	2026-12-05	rno04668	inflammation	TNF signaling pathway
+rno:81647	81647	Atf2	rat	KEGG	2026/12/04	2026-12-05	rno04668	inflammation	TNF signaling pathway
+rno:81649	81649	Mapk14	rat	KEGG	2026/12/04	2026-12-05	rno04668	inflammation	TNF signaling pathway
+rno:81687	81687	Mmp9	rat	KEGG	2026/12/04	2026-12-05	rno04668	inflammation	TNF signaling pathway
+rno:81707	81707	Mmp14	rat	KEGG	2026/12/04	2026-12-05	rno04668	inflammation	TNF signaling pathway
+rno:81736	81736	Nfkb1	rat	KEGG	2026/12/04	2026-12-05	rno04668	inflammation	TNF signaling pathway
+rno:81780	81780	Ccl5	rat	KEGG	2026/12/04	2026-12-05	rno04668	inflammation	TNF signaling pathway
+rno:84351	84351	Ikbkb	rat	KEGG	2026/12/04	2026-12-05	rno04668	inflammation	TNF signaling pathway
+rno:85243	85243	Pik3cb	rat	KEGG	2026/12/04	2026-12-05	rno04668	inflammation	TNF signaling pathway
+rno:89808	89808	Cx3cl1	rat	KEGG	2026/12/04	2026-12-05	rno04668	inflammation	TNF signaling pathway
+rno:89829	89829	Socs3	rat	KEGG	2026/12/04	2026-12-05	rno04668	inflammation	TNF signaling pathway
+mmu:11491	11491	Adam17	mouse	KEGG	2026/12/04	2026-12-05	mmu04668	inflammation	TNF signaling pathway
+mmu:11651	11651	Akt1	mouse	KEGG	2026/12/04	2026-12-05	mmu04668	inflammation	TNF signaling pathway
+mmu:11652	11652	Akt2	mouse	KEGG	2026/12/04	2026-12-05	mmu04668	inflammation	TNF signaling pathway
+mmu:11796	11796	Birc3	mouse	KEGG	2026/12/04	2026-12-05	mmu04668	inflammation	TNF signaling pathway
+mmu:11797	11797	Birc2	mouse	KEGG	2026/12/04	2026-12-05	mmu04668	inflammation	TNF signaling pathway
+mmu:11798	11798	Xiap	mouse	KEGG	2026/12/04	2026-12-05	mmu04668	inflammation	TNF signaling pathway
+mmu:11909	11909	Atf2	mouse	KEGG	2026/12/04	2026-12-05	mmu04668	inflammation	TNF signaling pathway
+mmu:11911	11911	Atf4	mouse	KEGG	2026/12/04	2026-12-05	mmu04668	inflammation	TNF signaling pathway
+mmu:12051	12051	Bcl3	mouse	KEGG	2026/12/04	2026-12-05	mmu04668	inflammation	TNF signaling pathway
+mmu:12367	12367	Casp3	mouse	KEGG	2026/12/04	2026-12-05	mmu04668	inflammation	TNF signaling pathway
+mmu:12369	12369	Casp7	mouse	KEGG	2026/12/04	2026-12-05	mmu04668	inflammation	TNF signaling pathway
+mmu:12370	12370	Casp8	mouse	KEGG	2026/12/04	2026-12-05	mmu04668	inflammation	TNF signaling pathway
+mmu:12608	12608	Cebpb	mouse	KEGG	2026/12/04	2026-12-05	mmu04668	inflammation	TNF signaling pathway
+mmu:12633	12633	Cflar	mouse	KEGG	2026/12/04	2026-12-05	mmu04668	inflammation	TNF signaling pathway
+mmu:12675	12675	Chuk	mouse	KEGG	2026/12/04	2026-12-05	mmu04668	inflammation	TNF signaling pathway
+mmu:12702	12702	Socs3	mouse	KEGG	2026/12/04	2026-12-05	mmu04668	inflammation	TNF signaling pathway
+mmu:12912	12912	Creb1	mouse	KEGG	2026/12/04	2026-12-05	mmu04668	inflammation	TNF signaling pathway
+mmu:12913	12913	Creb3	mouse	KEGG	2026/12/04	2026-12-05	mmu04668	inflammation	TNF signaling pathway
+mmu:12915	12915	Atf6b	mouse	KEGG	2026/12/04	2026-12-05	mmu04668	inflammation	TNF signaling pathway
+mmu:12977	12977	Csf1	mouse	KEGG	2026/12/04	2026-12-05	mmu04668	inflammation	TNF signaling pathway
+mmu:12981	12981	Csf2	mouse	KEGG	2026/12/04	2026-12-05	mmu04668	inflammation	TNF signaling pathway
+mmu:13614	13614	Edn1	mouse	KEGG	2026/12/04	2026-12-05	mmu04668	inflammation	TNF signaling pathway
+mmu:13650	13650	Rhbdf1	mouse	KEGG	2026/12/04	2026-12-05	mmu04668	inflammation	TNF signaling pathway
+mmu:14082	14082	Fadd	mouse	KEGG	2026/12/04	2026-12-05	mmu04668	inflammation	TNF signaling pathway
+mmu:14102	14102	Fas	mouse	KEGG	2026/12/04	2026-12-05	mmu04668	inflammation	TNF signaling pathway
+mmu:14205	14205	Vegfd	mouse	KEGG	2026/12/04	2026-12-05	mmu04668	inflammation	TNF signaling pathway
+mmu:14281	14281	Fos	mouse	KEGG	2026/12/04	2026-12-05	mmu04668	inflammation	TNF signaling pathway
+mmu:14825	14825	Cxcl1	mouse	KEGG	2026/12/04	2026-12-05	mmu04668	inflammation	TNF signaling pathway
+mmu:15894	15894	Icam1	mouse	KEGG	2026/12/04	2026-12-05	mmu04668	inflammation	TNF signaling pathway
+mmu:15945	15945	Cxcl10	mouse	KEGG	2026/12/04	2026-12-05	mmu04668	inflammation	TNF signaling pathway
+mmu:15953	15953	Ifi47	mouse	KEGG	2026/12/04	2026-12-05	mmu04668	inflammation	TNF signaling pathway
+mmu:15977	15977	Ifnb1	mouse	KEGG	2026/12/04	2026-12-05	mmu04668	inflammation	TNF signaling pathway
+mmu:16150	16150	Ikbkb	mouse	KEGG	2026/12/04	2026-12-05	mmu04668	inflammation	TNF signaling pathway
+mmu:16151	16151	Ikbkg	mouse	KEGG	2026/12/04	2026-12-05	mmu04668	inflammation	TNF signaling pathway
+mmu:16168	16168	Il15	mouse	KEGG	2026/12/04	2026-12-05	mmu04668	inflammation	TNF signaling pathway
+mmu:16176	16176	Il1b	mouse	KEGG	2026/12/04	2026-12-05	mmu04668	inflammation	TNF signaling pathway
+mmu:16182	16182	Il18r1	mouse	KEGG	2026/12/04	2026-12-05	mmu04668	inflammation	TNF signaling pathway
+mmu:16193	16193	Il6	mouse	KEGG	2026/12/04	2026-12-05	mmu04668	inflammation	TNF signaling pathway
+mmu:16362	16362	Irf1	mouse	KEGG	2026/12/04	2026-12-05	mmu04668	inflammation	TNF signaling pathway
+mmu:16396	16396	Itch	mouse	KEGG	2026/12/04	2026-12-05	mmu04668	inflammation	TNF signaling pathway
+mmu:16449	16449	Jag1	mouse	KEGG	2026/12/04	2026-12-05	mmu04668	inflammation	TNF signaling pathway
+mmu:16476	16476	Jun	mouse	KEGG	2026/12/04	2026-12-05	mmu04668	inflammation	TNF signaling pathway
+mmu:16477	16477	Junb	mouse	KEGG	2026/12/04	2026-12-05	mmu04668	inflammation	TNF signaling pathway
+mmu:16878	16878	Lif	mouse	KEGG	2026/12/04	2026-12-05	mmu04668	inflammation	TNF signaling pathway
+mmu:16992	16992	Lta	mouse	KEGG	2026/12/04	2026-12-05	mmu04668	inflammation	TNF signaling pathway
+mmu:17387	17387	Mmp14	mouse	KEGG	2026/12/04	2026-12-05	mmu04668	inflammation	TNF signaling pathway
+mmu:17392	17392	Mmp3	mouse	KEGG	2026/12/04	2026-12-05	mmu04668	inflammation	TNF signaling pathway
+mmu:17395	17395	Mmp9	mouse	KEGG	2026/12/04	2026-12-05	mmu04668	inflammation	TNF signaling pathway
+mmu:18033	18033	Nfkb1	mouse	KEGG	2026/12/04	2026-12-05	mmu04668	inflammation	TNF signaling pathway
+mmu:18035	18035	Nfkbia	mouse	KEGG	2026/12/04	2026-12-05	mmu04668	inflammation	TNF signaling pathway
+mmu:18706	18706	Pik3ca	mouse	KEGG	2026/12/04	2026-12-05	mmu04668	inflammation	TNF signaling pathway
+mmu:18707	18707	Pik3cd	mouse	KEGG	2026/12/04	2026-12-05	mmu04668	inflammation	TNF signaling pathway
+mmu:18708	18708	Pik3r1	mouse	KEGG	2026/12/04	2026-12-05	mmu04668	inflammation	TNF signaling pathway
+mmu:18709	18709	Pik3r2	mouse	KEGG	2026/12/04	2026-12-05	mmu04668	inflammation	TNF signaling pathway
+mmu:18710	18710	Pik3r3	mouse	KEGG	2026/12/04	2026-12-05	mmu04668	inflammation	TNF signaling pathway
+mmu:19094	19094	Mapk11	mouse	KEGG	2026/12/04	2026-12-05	mmu04668	inflammation	TNF signaling pathway
+mmu:19225	19225	Ptgs2	mouse	KEGG	2026/12/04	2026-12-05	mmu04668	inflammation	TNF signaling pathway
+mmu:19697	19697	Rela	mouse	KEGG	2026/12/04	2026-12-05	mmu04668	inflammation	TNF signaling pathway
+mmu:19766	19766	Ripk1	mouse	KEGG	2026/12/04	2026-12-05	mmu04668	inflammation	TNF signaling pathway
+mmu:20293	20293	Ccl12	mouse	KEGG	2026/12/04	2026-12-05	mmu04668	inflammation	TNF signaling pathway
+mmu:20296	20296	Ccl2	mouse	KEGG	2026/12/04	2026-12-05	mmu04668	inflammation	TNF signaling pathway
+mmu:20297	20297	Ccl20	mouse	KEGG	2026/12/04	2026-12-05	mmu04668	inflammation	TNF signaling pathway
+mmu:20304	20304	Ccl5	mouse	KEGG	2026/12/04	2026-12-05	mmu04668	inflammation	TNF signaling pathway
+mmu:20310	20310	Cxcl2	mouse	KEGG	2026/12/04	2026-12-05	mmu04668	inflammation	TNF signaling pathway
+mmu:20311	20311	Cxcl5	mouse	KEGG	2026/12/04	2026-12-05	mmu04668	inflammation	TNF signaling pathway
+mmu:20312	20312	Cx3cl1	mouse	KEGG	2026/12/04	2026-12-05	mmu04668	inflammation	TNF signaling pathway
+mmu:20339	20339	Sele	mouse	KEGG	2026/12/04	2026-12-05	mmu04668	inflammation	TNF signaling pathway
+mmu:208647	208647	Creb3l2	mouse	KEGG	2026/12/04	2026-12-05	mmu04668	inflammation	TNF signaling pathway
+mmu:208677	208677	Creb3l3	mouse	KEGG	2026/12/04	2026-12-05	mmu04668	inflammation	TNF signaling pathway
+mmu:217344	217344	Rhbdf2	mouse	KEGG	2026/12/04	2026-12-05	mmu04668	inflammation	TNF signaling pathway
+mmu:21926	21926	Tnf	mouse	KEGG	2026/12/04	2026-12-05	mmu04668	inflammation	TNF signaling pathway
+mmu:21929	21929	Tnfaip3	mouse	KEGG	2026/12/04	2026-12-05	mmu04668	inflammation	TNF signaling pathway
+mmu:21937	21937	Tnfrsf1a	mouse	KEGG	2026/12/04	2026-12-05	mmu04668	inflammation	TNF signaling pathway
+mmu:21938	21938	Tnfrsf1b	mouse	KEGG	2026/12/04	2026-12-05	mmu04668	inflammation	TNF signaling pathway
+mmu:22029	22029	Traf1	mouse	KEGG	2026/12/04	2026-12-05	mmu04668	inflammation	TNF signaling pathway
+mmu:22030	22030	Traf2	mouse	KEGG	2026/12/04	2026-12-05	mmu04668	inflammation	TNF signaling pathway
+mmu:22031	22031	Traf3	mouse	KEGG	2026/12/04	2026-12-05	mmu04668	inflammation	TNF signaling pathway
+mmu:22033	22033	Traf5	mouse	KEGG	2026/12/04	2026-12-05	mmu04668	inflammation	TNF signaling pathway
+mmu:22329	22329	Vcam1	mouse	KEGG	2026/12/04	2026-12-05	mmu04668	inflammation	TNF signaling pathway
+mmu:22341	22341	Vegfc	mouse	KEGG	2026/12/04	2026-12-05	mmu04668	inflammation	TNF signaling pathway
+mmu:231991	231991	Creb5	mouse	KEGG	2026/12/04	2026-12-05	mmu04668	inflammation	TNF signaling pathway
+mmu:23797	23797	Akt3	mouse	KEGG	2026/12/04	2026-12-05	mmu04668	inflammation	TNF signaling pathway
+mmu:257632	257632	Nod2	mouse	KEGG	2026/12/04	2026-12-05	mmu04668	inflammation	TNF signaling pathway
+mmu:26395	26395	Map2k1	mouse	KEGG	2026/12/04	2026-12-05	mmu04668	inflammation	TNF signaling pathway
+mmu:26397	26397	Map2k3	mouse	KEGG	2026/12/04	2026-12-05	mmu04668	inflammation	TNF signaling pathway
+mmu:26398	26398	Map2k4	mouse	KEGG	2026/12/04	2026-12-05	mmu04668	inflammation	TNF signaling pathway
+mmu:26399	26399	Map2k6	mouse	KEGG	2026/12/04	2026-12-05	mmu04668	inflammation	TNF signaling pathway
+mmu:26400	26400	Map2k7	mouse	KEGG	2026/12/04	2026-12-05	mmu04668	inflammation	TNF signaling pathway
+mmu:26408	26408	Map3k5	mouse	KEGG	2026/12/04	2026-12-05	mmu04668	inflammation	TNF signaling pathway
+mmu:26409	26409	Map3k7	mouse	KEGG	2026/12/04	2026-12-05	mmu04668	inflammation	TNF signaling pathway
+mmu:26410	26410	Map3k8	mouse	KEGG	2026/12/04	2026-12-05	mmu04668	inflammation	TNF signaling pathway
+mmu:26413	26413	Mapk1	mouse	KEGG	2026/12/04	2026-12-05	mmu04668	inflammation	TNF signaling pathway
+mmu:26414	26414	Mapk10	mouse	KEGG	2026/12/04	2026-12-05	mmu04668	inflammation	TNF signaling pathway
+mmu:26415	26415	Mapk13	mouse	KEGG	2026/12/04	2026-12-05	mmu04668	inflammation	TNF signaling pathway
+mmu:26416	26416	Mapk14	mouse	KEGG	2026/12/04	2026-12-05	mmu04668	inflammation	TNF signaling pathway
+mmu:26417	26417	Mapk3	mouse	KEGG	2026/12/04	2026-12-05	mmu04668	inflammation	TNF signaling pathway
+mmu:26419	26419	Mapk8	mouse	KEGG	2026/12/04	2026-12-05	mmu04668	inflammation	TNF signaling pathway
+mmu:26420	26420	Mapk9	mouse	KEGG	2026/12/04	2026-12-05	mmu04668	inflammation	TNF signaling pathway
+mmu:26427	26427	Creb3l1	mouse	KEGG	2026/12/04	2026-12-05	mmu04668	inflammation	TNF signaling pathway
+mmu:29857	29857	Mapk12	mouse	KEGG	2026/12/04	2026-12-05	mmu04668	inflammation	TNF signaling pathway
+mmu:330122	330122	Cxcl3	mouse	KEGG	2026/12/04	2026-12-05	mmu04668	inflammation	TNF signaling pathway
+mmu:53859	53859	Map3k14	mouse	KEGG	2026/12/04	2026-12-05	mmu04668	inflammation	TNF signaling pathway
+mmu:56532	56532	Ripk3	mouse	KEGG	2026/12/04	2026-12-05	mmu04668	inflammation	TNF signaling pathway
+mmu:56613	56613	Rps6ka4	mouse	KEGG	2026/12/04	2026-12-05	mmu04668	inflammation	TNF signaling pathway
+mmu:66513	66513	Tab1	mouse	KEGG	2026/12/04	2026-12-05	mmu04668	inflammation	TNF signaling pathway
+mmu:66724	66724	Tab3	mouse	KEGG	2026/12/04	2026-12-05	mmu04668	inflammation	TNF signaling pathway
+mmu:67384	67384	Bag4	mouse	KEGG	2026/12/04	2026-12-05	mmu04668	inflammation	TNF signaling pathway
+mmu:67457	67457	Frmd8	mouse	KEGG	2026/12/04	2026-12-05	mmu04668	inflammation	TNF signaling pathway
+mmu:68652	68652	Tab2	mouse	KEGG	2026/12/04	2026-12-05	mmu04668	inflammation	TNF signaling pathway
+mmu:69601	69601	Dab2ip	mouse	KEGG	2026/12/04	2026-12-05	mmu04668	inflammation	TNF signaling pathway
+mmu:71609	71609	Tradd	mouse	KEGG	2026/12/04	2026-12-05	mmu04668	inflammation	TNF signaling pathway
+mmu:72542	72542	Pgam5	mouse	KEGG	2026/12/04	2026-12-05	mmu04668	inflammation	TNF signaling pathway
+mmu:73086	73086	Rps6ka5	mouse	KEGG	2026/12/04	2026-12-05	mmu04668	inflammation	TNF signaling pathway
+mmu:74006	74006	Dnm1l	mouse	KEGG	2026/12/04	2026-12-05	mmu04668	inflammation	TNF signaling pathway
+mmu:74256	74256	Cyld	mouse	KEGG	2026/12/04	2026-12-05	mmu04668	inflammation	TNF signaling pathway
+mmu:74568	74568	Mlkl	mouse	KEGG	2026/12/04	2026-12-05	mmu04668	inflammation	TNF signaling pathway
+mmu:74769	74769	Pik3cb	mouse	KEGG	2026/12/04	2026-12-05	mmu04668	inflammation	TNF signaling pathway
+mmu:78284	78284	Creb3l4	mouse	KEGG	2026/12/04	2026-12-05	mmu04668	inflammation	TNF signaling pathway

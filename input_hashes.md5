@@ -1,0 +1,25 @@
+# 输入文件与中间对象哈希清单（MD5，2026-12-08 更新）
+# 用于最小复现包，锁定实际输入版本
+
+## 原始输入文件
+571c260ae0436c191d475c416adbf43e  13004666  data_raw/GSE45006/expr_rma.csv
+1311c738400ee275ab03ac4e0db00ccc   8817994  data_raw/STTT_mouse_bulk/sci_bulkrna_expression.csv
+11503f9ccce38b5120dc97bd6e606b9d       589  data_raw/STTT_mouse_bulk/sci_bulkrna_samples.csv
+6968a4ef3c389326953cfd082eb0ad70    337460  data_raw/GSE159638/raw_counts.txt.gz   # 注意：此为 GEO 子集(62基因)，非完整矩阵，未用于正文
+16703bcb5bc16d3ed1ba75ada15d7da7    739251  data_raw/GSE159638/cell_annotations.csv.gz
+a04c1658eef997fcb7b60d24b410776c    119102  metadata/gene_sets.tsv
+4628c9ca8c7ab06ff6f5b019ad94a89a     12015  metadata/ortholog/rat_mouse_symbol_map.tsv
+c3ea50515b15b3d8bba0582d923a0141     13790  metadata/ortholog/rat_mouse_symbol_map_v2.tsv            # 下游对齐格式（559 对，由主映射派生的三列版本）
+3eba104c7a12d045e59c0af6ed2526c5     86097  metadata/ortholog/rat_mouse_ensembl_ortholog_map_final.tsv # 版本化 Ensembl ID 正交映射（559 对，现行主映射）
+af4cfff178d8056c25c148f96e742185       990  metadata/ortholog/homologene.data
+
+## 单细胞完整矩阵（来自 GSE159638_RAW.tar 解压，25 样本 × 22,439 基因）
+# 注：25 个 *_raw_gene_counts_matrix.txt.gz 文件不逐一列 MD5，其归档 GSE159638_RAW.tar 的
+#     MD5 可向 GEO 核对；合并矩阵 → Seurat 对象(min.cells=3) → 15,731 基因。
+
+## 核心中间对象（脚本 readRDS 直接读取）
+f9a26206684fc436e2b47390e98452cf   6461995  results/limma_fit.rds                     # 大鼠 limma 拟合
+9d697e3107254dbe0fa21a95986cfc8a  386418105  results/scRNA_GSE159638_seurat.rds      # Seurat 对象 15,731×30,958
+31adb7db83573fcd2d0eaa0e0763affa   1756255  results/lineage_pseudobulk_data.rds      # pseudobulk 15,731×25
+8076b22fc4c1ddff9856b02b256625ba  42500096  results/scRNA_GSE159638_data.rds        # step6 定位数据(expr+注释)
+356602d3b1b536bb8534369966a2d0d2      5528  results/leading_edge_analysis.rds        # 旧 step14/18 的中间对象，已被 step21 新结果表取代（历史存档，非现行输入）

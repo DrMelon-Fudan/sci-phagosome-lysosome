@@ -1,0 +1,11 @@
+"gene","comparison","n_sections_treat","n_sections_ref","median_section_ratio","median_treat","median_ref"
+"Cd68","7days_vs_uninjured",12,12,16.609,2.6125,0.1573
+"Cd68","2months_vs_uninjured",12,12,12.9,2.0291,0.1573
+"Cd36","7days_vs_uninjured",12,12,12.437,0.2971,0.0239
+"Cd36","2months_vs_uninjured",12,12,9.732,0.2325,0.0239
+"Msr1","7days_vs_uninjured",12,12,17.746,0.2311,0.013
+"Msr1","2months_vs_uninjured",12,12,12.449,0.1621,0.013
+"Ctsb","7days_vs_uninjured",12,12,3.921,46.5069,11.8609
+"Ctsb","2months_vs_uninjured",12,12,2.794,33.1438,11.8609
+"Ctsl","7days_vs_uninjured",12,12,3.475,6.8381,1.9679
+"Ctsl","2months_vs_uninjured",12,12,2.348,4.6215,1.9679
